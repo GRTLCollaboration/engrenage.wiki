@@ -25,7 +25,7 @@ Jupyter notebook documentation is [[here |https://jupyter.org]].
 
 A complete but far too comprehensive guide to git is [[here|https://www.tutorialspoint.com/git/git_quick_guide.htm]]
 
-This is my newbie guide:
+This is my unofficial guide:
 
 The basic purpose of git is to allow you to save all your changes to a code so you can go back and see where you screwed up when things don't work. 
 
