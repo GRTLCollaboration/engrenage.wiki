@@ -13,7 +13,7 @@ In the longer term, the NR textbooks of Alcubierre, Baumgarte & Shapiro, and Shi
 
 ## Command line
 
-You should only need the command line to install python and open the jupyter notebook, but if you are now asking yourself "what is a command line?" or "where do I find this thing called a terminal?", see the instructions  [[here|https://www.ionos.co.uk/help/email/troubleshooting-mail-basicmail-business/access-the-command-prompt-or-terminal]] and a list of the main commands [[here|https://www.codecademy.com/article/command-line-commands]]. Googling how to do X using the terminal will get you anything else you need.
+You should only need the command line to install python and open the jupyter notebook, but if you are now asking yourself "what is a command line?" or "where do I find this thing called a terminal?", see the instructions  [[here|https://www.ionos.co.uk/help/email/troubleshooting-mail-basicmail-business/access-the-command-prompt-or-terminal]] and a list of the main commands [[here|https://www.codecademy.com/article/command-line-commands]]. Google is going to be your friend here.
 
 ## Python and Jupyter notebooks
 
