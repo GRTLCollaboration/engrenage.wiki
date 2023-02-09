@@ -29,7 +29,7 @@ This is my newbie guide:
 
 The basic purpose of git is to allow you to save all your changes to a code so you can go back and see where you screwed up when things don't work. 
 
-In the spirit of [[xkcd || https://xkcd.com/1597]], after getting [[setup | https://docs.github.com/en/get-started/quickstart/set-up-git]] and [[forking the repository I want to work on || https://docs.github.com/en/get-started/quickstart/fork-a-repo]] the commands I have memorised are:
+In the spirit of [[xkcd | https://xkcd.com/1597]], after getting [[setup | https://docs.github.com/en/get-started/quickstart/set-up-git]] and [[forking the repository I want to work on | https://docs.github.com/en/get-started/quickstart/fork-a-repo]] the commands I have memorised are:
 
 Clone repository:
 
