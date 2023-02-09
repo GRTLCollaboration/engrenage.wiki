@@ -1,0 +1,22 @@
+# Contents
+
+* [[Home|Home]]
+  * [[License | License]]
+  * [[Citation | Citation]]
+
+* [[Background on Numerical Relativity | Background on Numerical Relativity]]
+
+* [[Technical details specific to BabyGRChombo | Technical details specific to BabyGRChombo]]
+
+* [[Getting started|Getting started]]
+  * [[Key parts of the code | Key parts of the code]]
+  * [[Running the oscillaton example | Running the oscillaton example]]
+  * [[Running the black hole example | Running the black hole example]]
+  * [[Debugging and checking outputs | Debugging and checking outputs]]
+  * [[Exercises to extend the code | Exercises to extend the code ]]
+
+* [[Useful Resources|Useful Resources]]
+
+* [[Contributing to BabyGRChombo | Contributing to BabyGRChombo]]
+
+* [[Contact us | Contact us]]
