@@ -1,0 +1,1 @@
+You should not really be using BabyGRChombo for research. However, we will probably create a JOSS paper for BabyGRChombo in the future, so stay tuned. For now if you want to cite the code please just provide the url for the GitHub repo.
