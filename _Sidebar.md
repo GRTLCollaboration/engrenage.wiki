@@ -15,6 +15,7 @@
   * [[Useful code background | Useful code background]]
   * [[Running the oscillaton example | Running the oscillaton example]]
   * [[Running the black hole example | Running the black hole example]]
+  * [[Debugging | Debugging]]
 
 * [[Going pro|Going pro]]
   * [[Exercises to extend the code: level 0 | Exercises to extend the code: level 0 ]]
