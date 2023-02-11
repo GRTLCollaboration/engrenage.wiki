@@ -1,6 +1,6 @@
 Having learned the [[ADM decomposition|The ADM decomposition]], you may think you are now ready to code up the equations and evolve them. However, in their current form they are not suitable for evolving numerically and will lead to unstable simulations in which the constraints quickly diverge.
 
-The equations are recast into a form suitable for numerical evolution by way of several numerical tricks:
+The equations are recast into a form suitable for numerical evolution by way of several tricks:
 
 1. The ADM quantities, in particular the intrinsic curvature $\gamma_{ij}$ and extrinsic curvature $K_ij$, are decomposed into new variables which result in a more stable numerical evolution.
 
