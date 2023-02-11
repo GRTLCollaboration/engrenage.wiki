@@ -1,5 +1,3 @@
-## Basic structure of the code
-
 ### Examples folder
 
 The place to start is in the [Examples](https://github.com/KAClough/BabyGRChombo/tree/main/examples) folder, where there are currently two jupyter notebooks, one for each physical example. These are:
