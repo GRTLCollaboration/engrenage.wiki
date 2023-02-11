@@ -5,9 +5,11 @@ The equations are recast into a form suitable for numerical evolution by way of 
 1. The ADM quantities, in particular the intrinsic curvature $\gamma_{ij}$ and extrinsic curvature $K_ij$, are decomposed into new variables which result in a more stable numerical evolution.
 
 For the intrinsic curvature we separate out the metric $\gamma_{ij}$ into a conformal part $\bar \gamma_{ij}$ and a conformal factor $\phi$ as follows:
+
 $$ \gamma_{ij} = e^{4\phi} \bar \gamma_{ij}$$
 
 For the extrinsic curvature we separate out $K_{ij}$ into its trace (also the mean curvature of the slice) $K$ and traceless part $A_{ij}$, which is then further decomposed into a conformal part $\tilde A_{ij}$ in the same way as the intrinsic curvature:
+
 $$ K_{ij} = e^{4\phi} (A_{ij} + 1/3 K \bar \gamma_{ij}$$
 
 2. Multiples of the constraints (which are equal to zero, so can always be freely added) are added to the evolution equation for the extrinsic curvature $\partial_t K_ij$ in order to make it well posed. Being well-posed means that deviations in the constraints remain bounded in an evolution, which is a minimum for the system to be solvable numerically.
