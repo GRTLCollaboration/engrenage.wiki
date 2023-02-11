@@ -12,9 +12,9 @@
 
 * [[Getting started|Getting started]]
   * [[Key parts of the code | Key parts of the code]]
+  * [[Some useful concepts | Some useful concepts]]
   * [[Running the oscillaton example | Running the oscillaton example]]
   * [[Running the black hole example | Running the black hole example]]
-  * [[Debugging and checking outputs | Debugging and checking outputs]]
 
 * [[Going pro|Going pro]]
   * [[Exercises to extend the code: level 0 | Exercises to extend the code: level 0 ]]
