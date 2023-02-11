@@ -26,7 +26,7 @@ Please note our [[License | License]] and [[Citation | Citation]] guidance.
 
 If you know NR you probably don't need to learn BabyGRChombo :-) But maybe you want to use it to teach your own students about NR, which I strongly encourage!
 
-There are some features of BabyGRChombo that differ from standard 3+1D BSSN codes in order to get an acceptable runtime on a laptop - in particular the formulation uses the reference metric approach and spherical symmetry is assumed. There is also an option to use logarithmic radial coordinates. These features and their implementation are briefly described [[Technical details specific to BabyGRChombo|Technical details specific to BabyGRChombo]].
+There are some features of BabyGRChombo that differ from standard 3+1D BSSN codes in order to get an acceptable runtime on a laptop - in particular the formulation uses the reference metric approach and spherical symmetry is assumed. There is also an option to use logarithmic radial coordinates. These features and their implementation are briefly described in [[Technical details specific to BabyGRChombo|Technical details specific to BabyGRChombo]].
 
 Please note our [[License | License]] and [[Citation | Citation]] guidance.
 
