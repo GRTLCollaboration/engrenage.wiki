@@ -1,0 +1,1 @@
+Having mastered the basics of running and analysing examples in BabyGRChombo, you are now ready to make some amendments to the code and add new features. Doing so is one of the best ways to really understand what is going on. The suggested exercises here should take around half a day to complete if you are already familiar with the code.
