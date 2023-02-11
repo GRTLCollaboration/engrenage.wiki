@@ -1,4 +1,4 @@
-Welcome to the BabyGRChombo wiki!
+**Welcome to the BabyGRChombo wiki!**
 
 BabyGRChombo is a spherically symmetric BSSN code designed for teaching Numerical Relativity (NR), which is the solution of the Einstein Equations of General Relativity (GR) using numerical methods.
 
