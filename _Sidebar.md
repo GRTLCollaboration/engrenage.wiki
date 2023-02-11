@@ -5,6 +5,8 @@
   * [[Citation | Citation]]
 
 * [[Background on Numerical Relativity | Background on Numerical Relativity]]
+  * [[The ADM decomposition | The ADM decomposition]]
+  * [[BSSN - from ADM to evolution | BSSN - from ADM to evolution]]
 
 * [[Technical details specific to BabyGRChombo | Technical details specific to BabyGRChombo]]
 
