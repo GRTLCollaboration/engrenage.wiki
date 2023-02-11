@@ -17,7 +17,9 @@
   * [[Debugging and checking outputs | Debugging and checking outputs]]
 
 * [[Going pro|Going pro]]
-  * [[Exercises to extend the code | Exercises to extend the code ]]
+  * [[Exercises to extend the code: level 0 | Exercises to extend the code: level 0 ]]
+  * [[Exercises to extend the code: level 1 | Exercises to extend the code: level 1 ]]
+  * [[Exercises to extend the code: level 2 | Exercises to extend the code: level 2 ]]
 
 * [[Useful Resources|Useful Resources]]
 
