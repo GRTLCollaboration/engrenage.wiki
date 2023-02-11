@@ -4,7 +4,7 @@ Some useful resources for those starting out with BabyGRChombo are:
 
 If you are completely new to GR I personally like the books by [[Schutz |https://www.cambridge.org/highereducation/books/a-first-course-in-general-relativity/933C1A8C84420EF1349B676F0D70A065#overview]] and [[Carroll|https://www.preposterousuniverse.com/grnotes]], but there are many other options available and a quick google search will identify them for you.
 
-For more advanced reading it is usually hard to find a topic not covered by [[MKL|https://en.wikipedia.org/wiki/Gravitation_(book)]].
+For more advanced reading it is usually hard to find a topic not covered by [[MTW|https://en.wikipedia.org/wiki/Gravitation_(book)]].
 
 ## Numerical Relativity (NR) background
 
