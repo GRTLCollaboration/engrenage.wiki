@@ -20,10 +20,4 @@ $$ K_{ij} = e^{4\phi} (\tilde A_{ij} + \frac{1}{3} K \bar \gamma_{ij} )$$
 
 In classes, I discuss these issues in turn and try to give some physical intuition for each. My slides are [[here||]]. These issues are discussed in all the main NR texts in further detail, but for the purposes of using the code the main thing is to remember the names of the new conformal and traceless variables and how they relate to the ADM ones. They will be further modified as part of the BabyGRChombo code, as described in [[Technical details specific to BabyGRChombo|Technical details specific to BabyGRChombo]], so it is important to be familiar with them.
 
-## Other technical notes
-
-* This code uses the BSSN formulation of NR, which is not the only option, but is arguable one of the most common. Alternatives include General Harmonic Coordinates (GHC) and null coordinate methods. 
-
-* The code uses a dynamical gauge, which is not essential for spherically symmetric problems (one can use semi constrained methods to fix a gauge), but is more similar to the evolution methods used in larger 3+1D codes. 
-
-* Due to [Birkhoff's theorem](https://en.wikipedia.org/wiki/Birkhoff%27s_theorem_(relativity)) the code does not simulate situations with gravitational waves, which may make it seem rather pointless! However, I believe the code provides the best compromise, allowing you to learn the basics of NR for several non-trivial problems, whilst keeping the methods and coding aspects as simple as possible.
+Note that the BSSN formulation of NR is not the only option, but is arguable one of the most common. Alternatives include General Harmonic Coordinates (GHC) and null coordinate methods. 
