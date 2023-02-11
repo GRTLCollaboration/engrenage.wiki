@@ -1,4 +1,4 @@
-Having learned the [[ADM decomposition|The ADM decomposition]], you could be forgiven for thinking you are now ready to code up the equations and evolve them. However, in their current form they are not suitable for evolving numerically and will lead to unstable simulations in which the constraints quickly diverge.
+Having learned the [[ADM decomposition|The ADM decomposition]], you may think you are now ready to code up the equations and evolve them. However, in their current form they are not suitable for evolving numerically and will lead to unstable simulations in which the constraints quickly diverge.
 
 The equations are recast into a form suitable for numerical evolution by way of several numerical tricks:
 
