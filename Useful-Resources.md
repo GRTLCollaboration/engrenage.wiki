@@ -8,14 +8,14 @@ For more advanced reading it is usually hard to find a topic not covered by [[MT
 
 ## Numerical Relativity (NR) background
 
-There are many useful introductions to NR, but we recommend in particular the introductory book by [[Baumgarte and Shapiro | https://www.cambridge.org/core/books/numerical-relativity-starting-from-scratch/FB5B832C4ED8EFE65A5834C6D6D4657D]] as a companion to this course.
+There are many useful introductions to NR, but I would recommend in particular the introductory book by [[Baumgarte and Shapiro | https://www.cambridge.org/core/books/numerical-relativity-starting-from-scratch/FB5B832C4ED8EFE65A5834C6D6D4657D]] as a companion to this course.
 
 There are also the following open source resources:
 
 * [[ Living Reviews in Relativity | http://www.springer.com/gp/livingreviews/relativity/lrr-articles ]] has a dedicated section on Numerical Relativity.
 * [[ Eric Gourgoulhon's notes on NR | https://arxiv.org/abs/gr-qc/0703035 ]] give a detailed introduction to the ADM decomposition, with a focus on the geometric interpretation.
 
-In the longer term, the NR textbooks of Alcubierre, Baumgarte & Shapiro, and Shibata are useful for further detail. 
+In the longer term, the NR textbooks of Alcubierre, Baumgarte & Shapiro, and Shibata are useful for filling in the (important but more advanced) details. 
 
 ## Command line
 
