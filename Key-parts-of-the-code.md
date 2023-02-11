@@ -30,4 +30,4 @@ It aims to be self explanatory with plenty of comments and a (hopefully) clear n
 
 5. Finally, hamdiagnostic provides a (post processing) diagnostic for the Hamiltonian constraint, which is demonstrated in both examples.
 
-That's it! All these files are relatively short and should be fairly self explanatory - I recommend that you scan through them and try to parse what is happening at each point.
+That's it! All these files are relatively short and should be fairly self explanatory - I recommend that you scan through them and try to parse what is happening at each point. The tips in [[Useful code background | Useful code background]] may help with some of the more obscure parts of the code.
