@@ -12,7 +12,7 @@
 
 * [[Getting started|Getting started]]
   * [[Key parts of the code | Key parts of the code]]
-  * [[Some useful concepts | Some useful concepts]]
+  * [[Useful code background | Useful code background]]
   * [[Running the oscillaton example | Running the oscillaton example]]
   * [[Running the black hole example | Running the black hole example]]
 
