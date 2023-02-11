@@ -16,7 +16,7 @@ BabyGRChombo is probably not the best place for you to start. [[Useful Resources
 
 * *I know GR and want to learn NR*
 
-This course is designed for you! You should be able to start at [[Background on Numerical Relativity | Background on Numerical Relativity]] and work forward sequentially through the wiki.
+This course is designed for you! However, you will probably need to do some background reading before you start working with the code. You should be able to start at [[Background on Numerical Relativity | Background on Numerical Relativity]] and work forward sequentially through the wiki.
 
 Technical Note: This code uses the BSSN formulation of NR, which is not the only option, but is arguable one of the most common. Alternatives include General Harmonic Coordinates (GHC) and null coordinate methods. The code uses a dynamical gauge, which is not essential for spherically symmetric problems (one can use semi constrained methods to fix a gauge), but is more similar to the evolution methods used in larger 3+1D codes. Due to [[Birkhoff's theorem|https://en.wikipedia.org/wiki/Birkhoff%27s_theorem_(relativity)]] the code does not simulate situations with gravitational waves, which may make it seem rather pointless! However, I believe the code provides the best compromise, allowing you to learn the basics of NR for several non-trivial problems, whilst keeping the methods and coding aspects as simple as possible.
 
