@@ -4,5 +4,5 @@ In teaching BabyGRChombo I usually assume that students have followed a first un
 
 Key resources to learn the basics of numerical relativity are provided in [[Useful Resources | Useful Resources]], and if you are following this course independently I would recommend reading the introductory Baumgarte and Shapiro book that is listed there. It is a really easy to read and pedagogical introduction that comprehensively covers the key points you need to understand before starting to use the code. This can roughly be divided into two parts:
 
-1. The ADM decomposition of the Einstein Equations
-2. The BSSN reformulation of the equations and dynamical gauges
+1. The ADM decomposition of the Einstein Equations, for which background information is [[here|The ADM Decomposition]].
+2. The BSSN reformulation of the equations and dynamical gauges, for which background information is [[here|BSSN - from ADM to evolution]].
