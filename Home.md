@@ -18,7 +18,7 @@ BabyGRChombo is probably not the best place for you to start. [[Useful Resources
 
 This course is designed for you! You should be able to start at [[Background on Numerical Relativity | Background on Numerical Relativity]] and work forward sequentially through the wiki.
 
-Note that this code uses the BSSN formulation of NR, which is not the only option, but is very common. Alternatives include General Harmonic Coordinates (GHC) and null coordinate methods. The code uses a dynamical gauge, which is essential for spherically symmetric problems (one can use semi constrained methods to fix a gauge), but is more similar to the evolution methods used in larger 3+1D codes. 
+Technical Note: This code uses the BSSN formulation of NR, which is not the only option, but is arguable one of the most common. Alternatives include General Harmonic Coordinates (GHC) and null coordinate methods. The code uses a dynamical gauge, which is not essential for spherically symmetric problems (one can use semi constrained methods to fix a gauge), but is more similar to the evolution methods used in larger 3+1D codes. Due to [[Birkhoff's theorem|https://en.wikipedia.org/wiki/Birkhoff%27s_theorem_(relativity)]] the code does not simulate situations with gravitational waves, which may make it seem rather pointless! However, I believe the code provides the best compromise, allowing you to learn the basics of NR for non trivial problems, whilst keeping the methods and coding aspects as simple as possible.
 
 Please note our [[License | License]] and [[Citation | Citation]] guidance.
 
@@ -26,7 +26,7 @@ Please note our [[License | License]] and [[Citation | Citation]] guidance.
 
 If you know NR you probably don't need to learn BabyGRChombo :-) But maybe you want to use it to teach your own students about NR, which I strongly encourage!
 
-There are some features of BabyGRChombo that differ from standard BSSN codes - in particular the formulation uses the reference metric approach and spherical symmetry is assumed. There is also an option to use logarithmic radial coordinates. These features and their implementation are briefly described [[Technical details specific to BabyGRChombo|Technical details specific to BabyGRChombo]].
+There are some features of BabyGRChombo that differ from standard 3+1D BSSN codes in order to get an acceptable runtime on a laptop - in particular the formulation uses the reference metric approach and spherical symmetry is assumed. There is also an option to use logarithmic radial coordinates. These features and their implementation are briefly described [[Technical details specific to BabyGRChombo|Technical details specific to BabyGRChombo]].
 
 Please note our [[License | License]] and [[Citation | Citation]] guidance.
 
