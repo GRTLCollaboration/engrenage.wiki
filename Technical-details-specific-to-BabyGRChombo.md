@@ -2,7 +2,7 @@ There are some features of BabyGRChombo that differ from standard 3+1D BSSN code
 
 In particular the spherical symmetry that is assumed potentially gives rise to coordinate singularities at $r=0$. This is managed using the reference metric approach first proposed by Brown, plus a rescaling of the tensor components to factor out the $1/r$ dependencies related to the coordinate basis vectors. One can view the latter rescaling roughly as using an orthonormal spherical coordinate basis (as in standard undergraduate courses that avoid tensors). The [papers](https://github.com/KAClough/BabyGRChombo/tree/main/papers) section of the wiki provides all the background in these methods, but at a level of detail that is probably more than what you need for using the code. The slides for my lecture on the topic are [[here|]].
 
-Another small change is the option to use logarithmic radial coordinates, which only affects the way in which derivatives on the grid are calculated, and the way in which ghost zones are filled. More details are [[here| https://github.com/KAClough/BabyGRChombo/wiki/Key-parts-of-the-code]].
+Another small change is the option to use logarithmic radial coordinates, which only affects the way in which derivatives on the grid are calculated, and the way in which ghost zones are filled. More details are in [Useful code background](https://github.com/KAClough/BabyGRChombo/wiki/Useful-code-background).
 
 ## Other technical notes on BabyGRChombo
 
