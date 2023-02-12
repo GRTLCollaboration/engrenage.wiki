@@ -2,10 +2,20 @@
 
 They are...
 
+In this example we study the real scalar field example of a bosonic star, also called an oscillaton. This is a quasi stable object which decays over a time period much longer than its oscillation period. 
+
 ## How to run
 
-this
+You should be able to execute the sections of the workbook by pressing shift and then enter. At each stage, try to understand what the code is doing - setting up initial data, integrating the solution, or plotting outputs. 
 
 ## What you should see
 
-This
+If you plot the lapse you will see the "collapse of the lapse" that indicates the formation of the puncture gauge. 
+
+You can also look at the shift to see how it becomes positive over time, indicating that the timeline observers move outwards relative to the normal observers. Looking at K will tell you that the normal observers are converging (K is positive) and so the shift maintains them at a fixed separation once a stable gauge is reached. 
+
+If you plot the BSSN variables, you will see some evolution. But this is not physical, but only gauge evolution since the solution provided is of course stationary. What you observe is the gauge evolving from the isotropic one in which the initial data is solved for, and the "puncture gauge" type slicing that the code uses.
+
+You could convince yourself that this is only a gauge evolution by finding and plotting the horizon area and showing that is stays constant over time (exercise coming soon). 
+
+You can add a scalar field to the black hole to study how it behaves, as suggested in [Exercises to extend the code: level 2](https://github.com/KAClough/BabyGRChombo/wiki/Exercises-to-extend-the-code%3A-level-2).
