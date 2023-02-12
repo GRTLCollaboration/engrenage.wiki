@@ -41,13 +41,15 @@ The outer boundary cells are filled by just assuming that the function becomes s
 
 ### Spatial derivatives - finite differencing
 
-We calculate derivatives on the grid using finite difference methods. This simply means that, for example for the first derivative with respect to r, we say:
+We calculate derivatives on the grid using *finite difference methods*. This simply means that for the first derivative with respect to r, we do something like:
 
-$$\frac{\partial \phi}{\partial r} \approx \frac{(\phi(r+dx) - \phi(r-dx))}{2dx} $$
+$$\frac{\partial \phi}{\partial r} \approx \frac{(\phi(r+dr) - \phi(r-dr))}{2dr} $$
+
+For this the "stencil" is $[-1/2dr, 0, 1/2dr]$, where the central value is the weighting of the current grid point, and the other two are those applied to the values of the variable either side.
 
 By including more surrounding points (by increasing the complexity of the "stencil") we can get higher accuracy and the cost of greater complexity and a need for more ghost cells. The coefficients of the stencil can be obtained from a Taylor expansion.
 
-See the fourthorderderivatives and logderivatives as examples. 
+See the fourthorderderivatives and logderivatives for examples. 
 
 ## Time integration of "RHS" calculation
 
