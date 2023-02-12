@@ -2,7 +2,7 @@ If you feel comfortable with the material in [[Background on Numerical Relativit
 
 (Even if you don't feel 100% comfortable with the material above, I suggest you just get started with the code anyway as learning is a not a linear process. I learned a lot of what I know about GR from developing and using NR codes.)
 
-# Installation
+## Installation
 
 1. [Fork and clone](https://docs.github.com/en/get-started/quickstart/fork-a-repo)
    this repository.
