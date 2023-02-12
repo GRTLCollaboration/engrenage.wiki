@@ -1,4 +1,4 @@
-## Background on isotropic black hole
+## Physical background
 
 Black holes are key objects in GR! The isotropic form of the black hole metric was studied in an exercise in [The ADM decomposition](https://github.com/KAClough/BabyGRChombo/wiki/The-ADM-decomposition), so you should revise that if you are not familiar with it. It represents a wormhole spacetime where the region within the horizon is a (poorly resolved) mirror universe with spatial infinity mapping to the coordinate $r=0$. 
 
