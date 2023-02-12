@@ -1,8 +1,6 @@
 ## Background on isotropic black hole
 
-They are...
-
-In this example we study the real scalar field example of a bosonic star, also called an oscillaton. This is a quasi stable object which decays over a time period much longer than its oscillation period. 
+Black holes are key objects in GR! The isotropic form of the black hole metric was studied in an exercise in [The ADM decomposition](https://github.com/KAClough/BabyGRChombo/wiki/The-ADM-decomposition), so you should revise that if you are not familiar with it. It represents a wormhole spacetime where the region within the horizon is a (poorly resolved) mirror universe with spatial infinity mapping to the coordinate $r=0$. 
 
 ## How to run
 
