@@ -11,6 +11,7 @@
 * [[Technical details specific to BabyGRChombo | Technical details specific to BabyGRChombo]]
 
 * [[Getting started|Getting started]]
+  * [[Installation | Installation]]
   * [[Key parts of the code | Key parts of the code]]
   * [[Useful code background | Useful code background]]
   * [[Running the oscillaton example | Running the oscillaton example]]
