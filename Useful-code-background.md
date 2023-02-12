@@ -53,8 +53,9 @@ See the fourthorderderivatives and logderivatives for examples.
 
 ## Time integration of "RHS" calculation
 
-We make use of the highly optimised python 'ivp_solver' story do the time integration of our solution. This essentially just takes the initial state, and given a function which computes the right hand side (rhs, $\partial_t \phi$) does something like:
+We make use of the highly optimised python 'ivp_solver' to perform the time integration of our solution. This essentially just takes the initial state, and given a function which computes the right hand side (the "rhs", which is $\partial_t \phi$) does something like:
 
 $$\phi(t + dt) = \phi(t) + \partial_t \phi ~ dt$$
 
-Again in practise it uses a higher order method (RK45), but you probably don't need to worry too much about the detail of that.
+Again in practise it uses a higher order method (RK45), but you probably don't need to worry too much about the detail of that. The time stepping is adaptive so sometimes you may seem the time increase and then decrease again, as the method aims to maintain a certain error. Once the solution is obtained it is interpolated onto the points that you asked for in setting up the time vector (note therefore that the $dt$ you ask for does not determine the time stepping frequency).
+
