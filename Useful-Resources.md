@@ -29,7 +29,7 @@ Jupyter notebook documentation is [[here |https://jupyter.org]].
 
 ## Git guide
 
-A complete but far too comprehensive guide to git is [[here|https://www.tutorialspoint.com/git/git_quick_guide.htm]], (labelled a "git quick guide" without a hint of irony).
+A complete but far too comprehensive guide to git is [[here|https://www.tutorialspoint.com/git/git_quick_guide.htm]] (labelled a "git quick guide", without a hint of irony).
 
 ## Unofficial Git guide
 
