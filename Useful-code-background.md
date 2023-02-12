@@ -22,7 +22,7 @@ In the linear case the grid points are evenly spaced by $dx$ with the lowest tru
 
 There are 3 *ghost cells* at each end of the grid, which are not evolved but are filled according to some user specified rule. 
 
-For the points at the inner boundary $(-5dx/2, -3dx/2, -dx/2)$ the values can be directly copied from the corresponding evolved points in the positive $r>0$ part of the grid (but taking into account their parity change under $r\rarrow-r$, as specified in uservariables). 
+For the points at the inner boundary $(-5dx/2, -3dx/2, -dx/2)$ the values can be directly copied from the corresponding evolved points in the positive $r>0$ part of the grid (but taking into account their parity change under $r$ -> $-r$, as specified in uservariables). 
 
 The outer boundary cells are filled by assuming some predefined fall off in the values with $r$, again specified in uservariables.
 
@@ -35,7 +35,7 @@ For consistency the inner ghost cells then fall at $-dr/2$, $-dr/2 - dr/c$, $-dr
 
 There are 3 *ghost cells* at each end of the grid, which are not evolved but are filled according to some user specified rule. 
 
-For the points at the inner boundary the values are interpolated using a Taylor expansion from the values in the positive $r>0$ part of the grid (but taking into account their parity change under $r$->$-r$, as specified in uservariables). This function is provided in gridfunctions.
+For the points at the inner boundary the values are interpolated using a Taylor expansion from the values in the positive $r>0$ part of the grid (but taking into account their parity change under $r$ -> $-r$, as specified in uservariables). This function is provided in gridfunctions.
 
 The outer boundary cells are filled by just assuming that the function becomes spatially constant (so copying the value of the last valid grid point). It would be better to implement a fall of as in the linear case, but since logarithmic coordinates allow us to place the boundary far away, in practise it isn't necessary.
 
