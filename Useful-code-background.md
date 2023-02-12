@@ -6,7 +6,7 @@ The ordering of the variables is specified in uservariables. Note that spherical
 
 As a simple example, if our grid only had 4 points at [-r/2, r/2, 3r/2, 5r/2] then the state would be a long vector like:
 
-$$[u(-r/2), u(r/2), u(3r/2), u(5r/2), v(-r/2), v(r/2), v(3r/2), v(5r/2), phi(-r/2).... \alpha(3r/2), \alpha(5r/2)]$$
+$$[u(-r/2), u(r/2), u(3r/2), u(5r/2), v(-r/2), v(r/2), v(3r/2), v(5r/2), \phi(-r/2).... \alpha(3r/2), \alpha(5r/2)]$$
 
 ## Grid structure
 
