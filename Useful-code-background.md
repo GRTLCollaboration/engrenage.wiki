@@ -43,7 +43,7 @@ The outer boundary cells are filled by just assuming that the function becomes s
 
 We calculate derivatives on the grid using finite difference methods. This simply means that, for example for the first derivative with respect to r, we say:
 
-$$\frac{\partial \phi}{\partial r} \approx \phi(r+dx) - \phi(r-dx) / (2dx) $$
+$$\frac{\partial \phi}{\partial r} \approx \frac{(\phi(r+dx) - \phi(r-dx))}{2dx} $$
 
 By including more surrounding points (by increasing the complexity of the "stencil") we can get higher accuracy and the cost of greater complexity and a need for more ghost cells. The coefficients of the stencil can be obtained from a Taylor expansion.
 
@@ -53,6 +53,6 @@ See the fourthorderderivatives and logderivatives as examples.
 
 We make use of the highly optimised python 'ivp_solver' story do the time integration of our solution. This essentially just takes the initial state, and given a function which computes the right hand side (rhs, $\partial_t \phi$) does something like:
 
-$$\phi(t + dt) = \phi(t) + \partial_t \phi dt$$
+$$\phi(t + dt) = \phi(t) + \partial_t \phi ~ dt$$
 
 Again in practise it uses a higher order method (RK45), but you probably don't need to worry too much about the detail of that.
