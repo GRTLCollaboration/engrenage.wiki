@@ -10,11 +10,13 @@ $$[u(-r/2), u(r/2), u(3r/2), u(5r/2), v(-r/2), v(r/2), v(3r/2), v(5r/2), \phi(-r
 
 We will pack and unpack this state vector to assist in making the code more readable, but we can always just index into the variable we want at some position.
 
+When we obtain a *solution*, this contains a series of states, one for each timestep that we requested in setting up the example. The diagnostics for the Hamiltonian constraint is a good example of how to index into this solution.
+
 ## Grid structure
 
 ### Grid points and ghost cells
 
-*Linear*
+*Linear grid (default)*
 
 In the linear case the grid points are evenly spaced by $dx$ with the lowest true (evolved) point in the grid being placed at $dx/2$. 
 
@@ -24,26 +26,33 @@ For the points at the inner boundary $(-5dx/2, -3dx/2, -dx/2)$ the values can be
 
 The outer boundary cells are filled by assuming some predefined fall off in the values with $r$, again specified in uservariables.
 
-*Logarithmic*
+*Logarithmic grid - set 'r_is_logarithmic=True'*
 
-In the logarithmic case things are a bit more complicated.  case the grid points are evenly spaced by $dx$ with the lowest true (evolved) point in the grid being placed at $dx/2$. 
+In the logarithmic case things are a bit more complicated.  The grid points have a spacing that varies with position, with $dx$ being the spacing at the lowest true (evolved) point in the grid, which is placed at $dx/2$. 
+
+Subsequent points are located at $dr/2 + c ~ dr$, $dr/2 + c^2 ~ dr$ etc, with $c$ a user defined constant in gridfunctions.
+For consistency the inner ghost cells then fall at $-dr/2$, $-dr/2 - dr/c$, $-dr/2 - dr/c^2$.
 
 There are 3 *ghost cells* at each end of the grid, which are not evolved but are filled according to some user specified rule. 
 
-For the points at the inner boundary $(-5dx/2, -3dx/2, -dx/2)$ the values can be directly copied from the corresponding evolved points in the positive $r>0$ part of the grid (but taking into account their parity change under $r\rarrow-r$, as specified in uservariables). 
+For the points at the inner boundary the values are interpolated using a Taylor expansion from the values in the positive $r>0$ part of the grid (but taking into account their parity change under $r$->$-r$, as specified in uservariables). This function is provided in gridfunctions.
 
-The outer boundary cells are filled by assuming some predefined fall off in the values with $r$, again specified in uservariables.
-
+The outer boundary cells are filled by just assuming that the function becomes spatially constant (so copying the value of the last valid grid point). It would be better to implement a fall of as in the linear case, but since logarithmic coordinates allow us to place the boundary far away, in practise it isn't necessary.
 
 ### Spatial derivatives - finite differencing
 
-Log versus linear
+We calculate derivatives on the grid using finite difference methods. This simply means that, for example for the first derivative with respect to r, we say:
+
+$$\frac{\partial \phi}{\partial r} \approx \phi(r+dx) - \phi(r-dx) / (2dx) $$
+
+By including more surrounding points (by increasing the complexity of the "stencil") we can get higher accuracy and the cost of greater complexity and a need for more ghost cells. The coefficients of the stencil can be obtained from a Taylor expansion.
+
+See the fourthorderderivatives and logderivatives as examples. 
 
 ## Time integration of "RHS" calculation
 
-RK45 
-dissipation
-enforcing geometric constraints
+We make use of the highly optimised python 'ivp_solver' story do the time integration of our solution. This essentially just takes the initial state, and given a function which computes the right hand side (rhs, $\partial_t \phi$) does something like:
 
+$$\phi(t + dt) = \phi(t) + \partial_t \phi dt$$
 
-
+Again in practise it uses a higher order method (RK45), but you probably don't need to worry too much about the detail of that.
