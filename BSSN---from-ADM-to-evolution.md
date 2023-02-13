@@ -7,6 +7,7 @@ The equations are recast into a form suitable for numerical evolution by way of 
     For the intrinsic curvature we separate out the metric $\gamma_{ij}$ into a conformal part $\bar \gamma_{ij}$ and a conformal factor $\phi$ as follows:
 
 $$ \gamma_{ij} = e^{4\phi} \bar \gamma_{ij}$$
+
 For the extrinsic curvature we separate out $K_{ij}$ into its trace (also the mean curvature of the slice) $K$ and traceless part $A_{ij}$, which is then further decomposed into a conformal part $\bar A_{ij}$ in the same way as the intrinsic curvature:
 
 $$ K_{ij} = e^{4\phi} (\bar A_{ij} + \frac{1}{3} K \bar \gamma_{ij} )$$
