@@ -12,7 +12,7 @@ For the extrinsic curvature we separate out $K_{ij}$ into its trace (also the me
 
 $$ K_{ij} = e^{4\phi} (\bar A_{ij} + \frac{1}{3} K \bar \gamma_{ij} )$$
 
-2. Multiples of the constraints (which are equal to zero, so can always be freely added) are added to the evolution equation for the extrinsic curvature $\partial_t K_ij$ in order to make it well posed. Being well-posed means that deviations in the constraints remain bounded in an evolution, which is a minimum for the system to be solvable numerically.
+2. Multiples of the constraints (which are equal to zero, so can always be freely added) are added to the evolution equation for the extrinsic curvature $\partial_t K_{ij}$ in order to make it well posed. Being well-posed means that deviations in the constraints remain bounded in an evolution, which is a minimum for the system to be solvable numerically.
 
 3. Another change required for well-posedness is to promote a quantity related to the (3D) Christoffel symbol for the conformal part of the intrinsic metric $\bar \gamma_{ij}$ to a new evolution variable $\bar\Gamma^k = \bar \gamma^{ij} \bar \Gamma^k_{ij}$. Since we know the evolution equation for $\bar \gamma_{ij}$, we can fairly easily find (although with quite a bit of maths) the equation for the evolution of $\bar \Gamma^k$ (which is related to its spatial derivative in each direction). On the face of it this seems like extra work for no gain, but replacing mixed second derivatives of the spatial metric with first derivatives of $\bar \Gamma^k$ casts the equations into a hyperbolic form that is stable for evolution.
 
