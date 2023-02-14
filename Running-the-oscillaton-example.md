@@ -18,13 +18,24 @@ In this example we study the real scalar field example of a bosonic star, also c
 
 You should be able to execute the sections of the workbook by pressing shift and then enter. At each stage, try to understand what the code is doing - setting up initial data, integrating the solution, or plotting outputs. 
 
-## What you should see
+## Key things to observe
 
 If you plot the field value at the centre you should see that it oscillates periodically with a fixed amplitude (the decay rate is too slow to be observed). 
 
 You can also plot the field value profile in space over time, which shows the shape of the oscillaton. 
 
 If you plot the BSSN variables, you will see some evolution. But this is not physical, but only gauge evolution since the solution provided is the stationary one. What you observe is the gauge evolving from the areal polar one in which the initial data is solved for, and the "puncture gauge" type slicing that the code uses.
+
+## Some exercises to try
+
+1. Review the features mentioned [here](https://github.com/KAClough/BabyGRChombo/wiki/Useful-code-background). Find where are they implemented in the code and confirm they work as described.
+2. Look at the evolution of each of the variables and try to think of what physically is happening (refer to the lecture slides [[here|]] to remind yourself what each quantity is).
+3. The main "diagnostic" is the Hamiltonian constraint. Simplify the expression in Eq. (13) of the Baumgarte paper for the case of spherical symmetry and find and match it to that in the implementation in the code.
+4. How small a constraint error is ok? The important thing is that the magnitude of the error should reduce as the resolution is increased - check that this does happens, both for the initial conditions and the evolution.
+5. Change the gauge evolution - set the lapse to 1 and the shift to zero (for all time - think about initial conditions and evolution). Does the simulation remain stable?
+6. Find and set G=0. What does this do physically? Does the code remain stable? Are the constraints satisfied?
+
+## Further extensions
 
 You can convince yourself that this is only a gauge evolution if you study the energy in more detail, as suggested in [Exercises to extend the code: level 2](https://github.com/KAClough/BabyGRChombo/wiki/Exercises-to-extend-the-code%3A-level-2).
 
