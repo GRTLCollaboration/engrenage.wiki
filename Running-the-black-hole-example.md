@@ -24,7 +24,7 @@ If you plot the BSSN variables, you will see some evolution. But this is not phy
 4. How small a constraint error is ok? The important thing is that the magnitude of the error should reduce as the resolution is increased - check that this does happens, both for the initial conditions and the evolution.
 5. Change the gauge evolution - set just the shift to zero (for all time - think about initial conditions and evolution). Does the simulation remain stable?
 
-## Extensions to try
+## Further Extensions
 
 You could convince yourself that this is only a gauge evolution by finding and plotting the horizon area and showing that is stays constant over time (exercise coming soon). 
 
