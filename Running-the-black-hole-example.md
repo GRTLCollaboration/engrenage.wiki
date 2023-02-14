@@ -20,9 +20,10 @@ If you plot the BSSN variables, you will see some evolution. But this is not phy
 
 1. Review the features mentioned [here](https://github.com/KAClough/BabyGRChombo/wiki/Useful-code-background). Find where are they implemented in the code and confirm they work as described.
 2. Look at the evolution of each of the variables and try to think of what physically is happening (refer to the lecture slides [[here|]] to remind yourself what each quantity is).
-3. The main "diagnostic" is the Hamiltonian constraint. Simplify the expression in Eq. (13) of the Baumgarte paper for the case of spherical symmetry and find and match it to that in the implementation in the code.
+3. The main "diagnostic" is the Hamiltonian constraint. Why is it so bad in the centre at the initial time?
 4. How small a constraint error is ok? The important thing is that the magnitude of the error should reduce as the resolution is increased - check that this does happens, both for the initial conditions and the evolution.
-5. Change the gauge evolution - set just the shift to zero (for all time - think about initial conditions and evolution). Does the simulation remain stable?
+5. Change the gauge evolution - change the value of the damping parameter eta and see its effect on the evolution of the shift vector. Set just the shift to zero (for all time - think about initial conditions and evolution). Does the simulation remain stable?
+6. What is happening at line 50-61 of the rhsevolution.py code? Comment this part out and see if the simulation remains stable. 
 
 ## Further Extensions
 
