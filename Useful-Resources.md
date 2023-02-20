@@ -1,4 +1,4 @@
-Some useful resources for those starting out with BabyGRChombo are:
+Some useful resources for those starting out with Engrenage are:
 
 ## General Relativity (GR) background
 
