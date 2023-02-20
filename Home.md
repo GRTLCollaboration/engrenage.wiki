@@ -1,19 +1,19 @@
-**Welcome to the BabyGRChombo wiki!**
+**Welcome to the Engrenage wiki!**
 
-BabyGRChombo is a spherically symmetric BSSN code designed for teaching Numerical Relativity (NR), which is the solution of the Einstein Equations of General Relativity (GR) using numerical methods. The code includes a scalar field (obeying the [Klein Gordon equation](https://en.wikipedia.org/wiki/Klein–Gordon_equation) for a minimally coupled spin 0 field) as the matter source of the metric curvature.
+Engrenage (the code formerly known as BabyGRChombo) is a spherically symmetric BSSN code designed for teaching Numerical Relativity (NR), which is the solution of the Einstein Equations of General Relativity (GR) using numerical methods. The code includes a scalar field (obeying the [Klein Gordon equation](https://en.wikipedia.org/wiki/Klein–Gordon_equation) for a minimally coupled spin 0 field) as the matter source of the metric curvature.
 It currently includes two physical examples - a black hole and a real scalar boson star (or oscillaton).
 
-We have put together the following set of documentation which we hope will help you to get started using BabyGRChombo. A contents bar should be shown on the right hand side of the wiki (or below if you are on a small screen) to help you navigate the documentation.
+We have put together the following set of documentation which we hope will help you to get started using Engrenage. A contents bar should be shown on the right hand side of the wiki (or below if you are on a small screen) to help you navigate the documentation.
 
 **Here are some suggestions on where to start depending on what you want to know:**
 
-* *I want to use BabyGRChombo for my research project*
+* *I want to use Engrenage for my research project*
 
-Stop! BabyGRChombo is not designed for doing actual research projects (although for creating small tests, or masters level projects to learn NR it may be useful). You should instead go to BabyGRChombo's parent [[GRChombo|https://github.com/GRChombo]] or another more developed NR code.
+Stop! Engrenage is not designed for doing actual research projects (although for creating small tests, or masters level projects to learn NR it may be useful). You should instead go to Engrenage's parent [[GRChombo|https://github.com/GRChombo]] or another more developed NR code.
 
 * *I don't know anything about GR and want to learn NR*
 
-BabyGRChombo is probably not the best place for you to start. [[Useful Resources|Useful Resources]] provides some suggestions for texts you could start with, but you should as a minimum follow an undergraduate level course in GR before attempting to learn NR.
+Engrenage is probably not the best place for you to start. [[Useful Resources|Useful Resources]] provides some suggestions for texts you could start with, but you should as a minimum follow an undergraduate level course in GR before attempting to learn NR.
 
 * *I know GR and want to learn NR*
 
@@ -25,18 +25,18 @@ Please note our [[License | License]] and [[Citation | Citation]] guidance.
 
 * *I know NR and want to learn/use BabyGRChombo*
 
-If you know NR you probably don't need to learn BabyGRChombo :-) But maybe you want to use it to teach your own students about NR, which I strongly encourage!
+If you know NR you probably don't need to learn Engrenage :-) But maybe you want to use it to teach your own students about NR, which I strongly encourage!
 
-There are some features of BabyGRChombo that differ from standard 3+1D BSSN codes in order to get an acceptable runtime on a laptop - in particular the formulation uses the reference metric approach and spherical symmetry is assumed. There is also an option to use logarithmic radial coordinates. These features and their implementation are briefly described in [[Technical details specific to BabyGRChombo|Technical details specific to BabyGRChombo]].
+There are some features of Engrenage that differ from standard 3+1D BSSN codes in order to get an acceptable runtime on a laptop - in particular the formulation uses the reference metric approach and spherical symmetry is assumed. There is also an option to use logarithmic radial coordinates. These features and their implementation are briefly described in [[Technical details specific to Engrenage|Technical details specific to Engrenage]].
 
 Please note our [[License | License]] and [[Citation | Citation]] guidance.
 
-* *I have used BabyGRChombo and I want to report a bug*
+* *I have used Engrenage and I want to report a bug*
 
 Please file an issue in GitHub and provide sufficient detail for us to recreate the problem. You can also [[Contact us | Contact us]], but raising an issue is preferred if the problem is code related.
 
-* *I have used BabyGRChombo and I want to contribute to the code*
+* *I have used Engrenage and I want to contribute to the code*
 
-Great! Please see [[Contributing to BabyGRChombo | Contributing to BabyGRChombo]] for more details.
+Great! Please see [[Contributing to Engrenage | Contributing to Engrenage]] for more details.
 
-**DISCLAIMER: Whilst we have done our best to only include things which are well tested, we can't guarantee that everything works perfectly. Use of BabyGRChombo is at your own risk!**
+**DISCLAIMER: Whilst we have done our best to only include things which are well tested, we can't guarantee that everything works perfectly. Use of Engrenage is at your own risk!**
