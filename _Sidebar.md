@@ -8,7 +8,7 @@
   * [[The ADM decomposition | The ADM decomposition]]
   * [[BSSN - from ADM to evolution | BSSN - from ADM to evolution]]
 
-* [[Technical details specific to BabyGRChombo | Technical details specific to BabyGRChombo]]
+* [[Technical details specific to Engrenage | Technical details specific to Engrenage]]
 
 * [[Getting started|Getting started]]
   * [[Installation | Installation]]
@@ -25,6 +25,6 @@
 
 * [[Useful Resources|Useful Resources]]
 
-* [[Contributing to BabyGRChombo | Contributing to BabyGRChombo]]
+* [[Contributing to Engrenage | Contributing to Engrenage]]
 
 * [[Contact us | Contact us]]
