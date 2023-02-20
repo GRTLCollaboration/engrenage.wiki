@@ -1,4 +1,4 @@
-BabyGRChombo is made publicly available under the 3 clause BSD license.
+Engrenage is made publicly available under the 3 clause BSD license.
 
 Copyright 2022, Katy Clough
 
