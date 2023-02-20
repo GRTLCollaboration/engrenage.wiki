@@ -1,6 +1,6 @@
 ## Citation
 
-You should not really be using BabyGRChombo for research. However, I will probably create a JOSS paper for BabyGRChombo in the future, so stay tuned. For now if you want to cite the code please just provide the url for the GitHub repo.
+You should not really be using Engrenage for research. However, I will probably create a JOSS paper for Engrenage in the future, so stay tuned. For now if you want to cite the code please just provide the url for the GitHub repo.
 
 ## Acknowledgements
 
@@ -8,4 +8,4 @@ This code is based on a private spherically adapted (but not spherically symmetr
 
 This code has also benefitted from input from Nils Vu @nilsvu ("You don't use python environments? I don't even know where to start..."), Leo Stein @duetosymmetry ("Why wouldn't you use the existing numpy functions for that?") and bug spotting from Cristian Joana @cjoana and Cheng-Hsin Cheng @chcheng3 when this code debuted at the ICERM Numerical Relativity Community Summer School in August 2022.
 
-The main developer of BabyGRChombo is [Katy Clough](https://www.qmul.ac.uk/maths/profiles/katyclough.html), who is supported by a UK STFC Ernest Rutherford Fellowship ST/V003240/1.
+The main developer of Engrenage is [Katy Clough](https://www.qmul.ac.uk/maths/profiles/katyclough.html), who is supported by a UK STFC Ernest Rutherford Fellowship ST/V003240/1.
