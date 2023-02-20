@@ -1,3 +1,3 @@
-If you feel comfortable with the material in [[Background on Numerical Relativity | Background on Numerical Relativity]] and have reviewed the [[Technical details specific to BabyGRChombo | Technical details specific to BabyGRChombo]] you are ready to get started using the code. 
+If you feel comfortable with the material in [[Background on Numerical Relativity | Background on Numerical Relativity]] and have reviewed the [[Technical details specific to Engrenage | Technical details specific to Engrenage]] you are ready to get started using the code. 
 
 (Even if you don't feel 100% comfortable with the material above, I suggest you just get started with the code anyway as learning is a not a linear process. I learned a lot of what I know about GR from developing and using NR codes.)
