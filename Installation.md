@@ -1,7 +1,7 @@
 Please refer to [[Useful resources | Useful Resources]] for some tips if you are not familiar with the command line or GitHub.
 
 1. [Fork and clone](https://docs.github.com/en/get-started/quickstart/fork-a-repo)
-   this repository.
+   this repository (or just download the zip of all the files, they are not large - this is the simpler option if you are not too familiar with git).
 
 2. Create a [Python environment](https://docs.python.org/3/tutorial/venv.html),
    e.g. in `./env`:
