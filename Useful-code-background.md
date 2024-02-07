@@ -18,7 +18,9 @@ When we obtain a *solution*, this contains a series of states, one for each time
 
 To set up a Grid object we need 3 inputs:
 
-```test_grid = Grid(max_r, num_points, log_factor)
+```
+test_grid = Grid(max_r, num_points, log_factor)
+```
 
 The first, `max_r` tells it how big the grid should be, num_points is the total number of points (including ghost cells) and the log_factor controls the spacing of the grid, as detailed below. To select a grid with a fixed spacing this can simply be set to 1 (or omitted in which case it defaults to 1).
 
