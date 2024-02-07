@@ -22,13 +22,13 @@ To set up a Grid object we need 3 inputs:
 test_grid = Grid(max_r, num_points, log_factor)
 ```
 
-The first, `max_r` tells it how big the grid should be, num_points is the total number of points (including ghost cells) and the log_factor controls the spacing of the grid, as detailed below. To select a grid with a fixed spacing this can simply be set to 1 (or omitted in which case it defaults to 1).
+The first, `max_r` tells it how big the grid should be, `num_points` is the total number of points (including ghost cells) and the `log_factor` controls the spacing of the grid, as detailed below. To select a grid with a fixed spacing this can simply be set to 1 (or omitted in which case it defaults to 1).
 
 There are 3 *ghost cells* at each end of the grid, which are not evolved but are filled according to some user specified rules. For the points at the inner boundary the values can be directly copied from the corresponding evolved points in the positive $r>0$ part of the grid (but taking into account their parity change under $r$ -> $-r$, as specified in uservariables). 
 
 The outer boundary cells are filled by assuming some predefined fall off in the values with $r$, again specified in uservariables.
 
-If we set 'log_factor' to a value that is not 1, the grid points have a spacing that varies with position, with $dx$ being the spacing at the lowest true (evolved) point in the grid, which is placed at $dx/2$. 
+If we set `log_factor` to a value that is not 1, the grid points have a spacing that varies with position, with $dx$ being the spacing at the lowest true (evolved) point in the grid, which is placed at $dx/2$. 
 
 Subsequent points are located at $dr/2 + c ~ dr$, $dr/2 + c^2 ~ dr$ etc, with $c$ the specified `log_factor`.
 For consistency the inner ghost cells then fall at $-dr/2$, $-dr/2 - dr/c$, $-dr/2 - dr/c^2$.
@@ -42,6 +42,8 @@ $$\frac{\partial \phi}{\partial r} \approx \frac{(\phi(r+dr) - \phi(r-dr))}{2dr}
 For this the "stencil" is $[-1/2dr, 0, 1/2dr]$, where the central value is the weighting of the current grid point, and the other two are those applied to the values of the variable either side.
 
 By including more surrounding points (by increasing the complexity of the "stencil") we can get higher accuracy and the cost of greater complexity and a need for more ghost cells. The coefficients of the stencil can be obtained from fitting a Lagrange polynomial to the points and evaluating its derivatives in terms of the function values and their spacing.
+
+These stencils can be packages into a matrix that is applied to the whole vector of values for a given variable at a certain time, to return the values of the derivatives at each point.
 
 See the Derivatives class for examples. 
 
