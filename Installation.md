@@ -3,7 +3,7 @@ Please refer to [[Useful resources | Useful Resources]] for some tips if you are
 1. [Fork and clone](https://docs.github.com/en/get-started/quickstart/fork-a-repo)
    this repository (or just download the zip of all the files, they are not large - this is the simpler option if you are not too familiar with git).
 
-2. Create a [Python environment](https://docs.python.org/3/tutorial/venv.html),
+2. Having obtained a python distribution on your computer (if you are just starting out you may want to use [Anaconda](https://www.anaconda.com/download)), create a [Python environment](https://docs.python.org/3/tutorial/venv.html), create a [Python environment](https://docs.python.org/3/tutorial/venv.html),
    e.g. in `./env`:
 
     ```sh
