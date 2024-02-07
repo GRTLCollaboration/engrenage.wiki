@@ -1,6 +1,6 @@
 ## Data structure
 
-The data for the variable values at any timestep is stored in a *state*. The structure of the state is that is has all the data for the first variable (u) from the inner ghost cell to the outer ghost cell, the all the data for the second variable (v), and so on.
+The data for the variable values at any timestep is stored in a *state*. The structure of the state is that it has all the data for the first variable (u) from the inner ghost cell to the outer ghost cell, then all the data for the second variable (v), and so on.
 
 The ordering of the variables is specified in uservariables. Note that spherical symmetry implies that the only non zero values for the rank 2 tensors are the diagonal elements, and for vectors only the r component.
 
@@ -16,28 +16,20 @@ When we obtain a *solution*, this contains a series of states, one for each time
 
 ### Grid points and ghost cells
 
-*Linear grid (default)*
+To set up a Grid object we need 3 inputs:
 
-In the linear case the grid points are evenly spaced by $dx$ with the lowest true (evolved) point in the grid being placed at $dx/2$. 
+```test_grid = Grid(max_r, num_points, log_factor)
 
-There are 3 *ghost cells* at each end of the grid, which are not evolved but are filled according to some user specified rule. 
+The first, `max_r` tells it how big the grid should be, num_points is the total number of points (including ghost cells) and the log_factor controls the spacing of the grid, as detailed below. To select a grid with a fixed spacing this can simply be set to 1 (or omitted in which case it defaults to 1).
 
-For the points at the inner boundary $(-5dx/2, -3dx/2, -dx/2)$ the values can be directly copied from the corresponding evolved points in the positive $r>0$ part of the grid (but taking into account their parity change under $r$ -> $-r$, as specified in uservariables). 
+There are 3 *ghost cells* at each end of the grid, which are not evolved but are filled according to some user specified rules. For the points at the inner boundary the values can be directly copied from the corresponding evolved points in the positive $r>0$ part of the grid (but taking into account their parity change under $r$ -> $-r$, as specified in uservariables). 
 
 The outer boundary cells are filled by assuming some predefined fall off in the values with $r$, again specified in uservariables.
 
-*Logarithmic grid - set 'r_is_logarithmic=True'*
+If we set 'log_factor' to a value that is not 1, the grid points have a spacing that varies with position, with $dx$ being the spacing at the lowest true (evolved) point in the grid, which is placed at $dx/2$. 
 
-In the logarithmic case things are a bit more complicated.  The grid points have a spacing that varies with position, with $dx$ being the spacing at the lowest true (evolved) point in the grid, which is placed at $dx/2$. 
-
-Subsequent points are located at $dr/2 + c ~ dr$, $dr/2 + c^2 ~ dr$ etc, with $c$ a user defined constant in gridfunctions.
+Subsequent points are located at $dr/2 + c ~ dr$, $dr/2 + c^2 ~ dr$ etc, with $c$ the specified `log_factor`.
 For consistency the inner ghost cells then fall at $-dr/2$, $-dr/2 - dr/c$, $-dr/2 - dr/c^2$.
-
-There are 3 *ghost cells* at each end of the grid, which are not evolved but are filled according to some user specified rule. 
-
-For the points at the inner boundary the values are interpolated using a Taylor expansion from the values in the positive $r>0$ part of the grid (but taking into account their parity change under $r$ -> $-r$, as specified in uservariables). This function is provided in gridfunctions.
-
-The outer boundary cells are filled by just assuming that the function becomes spatially constant (so copying the value of the last valid grid point). It would be better to implement a fall of as in the linear case, but since logarithmic coordinates allow us to place the boundary far away, in practise it isn't necessary.
 
 ### Spatial derivatives - finite differencing
 
@@ -47,9 +39,9 @@ $$\frac{\partial \phi}{\partial r} \approx \frac{(\phi(r+dr) - \phi(r-dr))}{2dr}
 
 For this the "stencil" is $[-1/2dr, 0, 1/2dr]$, where the central value is the weighting of the current grid point, and the other two are those applied to the values of the variable either side.
 
-By including more surrounding points (by increasing the complexity of the "stencil") we can get higher accuracy and the cost of greater complexity and a need for more ghost cells. The coefficients of the stencil can be obtained from a Taylor expansion.
+By including more surrounding points (by increasing the complexity of the "stencil") we can get higher accuracy and the cost of greater complexity and a need for more ghost cells. The coefficients of the stencil can be obtained from fitting a Lagrange polynomial to the points and evaluating its derivatives in terms of the function values and their spacing.
 
-See the fourthorderderivatives and logderivatives for examples. 
+See the Derivatives class for examples. 
 
 ## Time integration of "RHS" calculation
 
@@ -57,5 +49,4 @@ We make use of the highly optimised python 'ivp_solver' to perform the time inte
 
 $$\phi(t + dt) = \phi(t) + \partial_t \phi ~ dt$$
 
-Again in practise it uses a higher order method (RK45), but you probably don't need to worry too much about the detail of that. The time stepping is adaptive so sometimes you may seem the time increase and then decrease again, as the method aims to maintain a certain error. Once the solution is obtained it is interpolated onto the points that you asked for in setting up the time vector (note therefore that the $dt$ you ask for does not determine the time stepping frequency).
-
+Again in practise it uses a higher order method (RK4, but checking and adjusting the timestep using RK5), but you probably don't need to worry too much about the detail of that. The time stepping is adaptive so sometimes you may seem the time increase and then decrease again, as the method aims to maintain a certain error. Once the solution is obtained it is interpolated onto the points that you asked for in setting up the time vector (note therefore that the vector of times `t` that you ask for does not determine the time stepping frequency, only the sampling of the outputs).
