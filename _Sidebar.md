@@ -23,6 +23,8 @@
   * [[Exercises to extend the code: level 1 | Exercises to extend the code: level 1 ]]
   * [[Exercises to extend the code: level 2 | Exercises to extend the code: level 2 ]]
 
+* [[New Horizons for Psi workshop|New Horizons for Psi workshop]]
+
 * [[Useful Resources|Useful Resources]]
 
 * [[Contributing to Engrenage | Contributing to Engrenage]]
