@@ -43,7 +43,7 @@ For this the "stencil" is $[-1/2dr, 0, 1/2dr]$, where the central value is the w
 
 By including more surrounding points (by increasing the complexity of the "stencil") we can get higher accuracy and the cost of greater complexity and a need for more ghost cells. The coefficients of the stencil can be obtained from fitting a Lagrange polynomial to the points and evaluating its derivatives in terms of the function values and their spacing.
 
-These stencils can be packages into a matrix that is applied to the whole vector of values for a given variable at a certain time, to return the values of the derivatives at each point.
+These stencils can be packaged into a matrix that is applied to the whole vector of values for a given variable at a certain time, to return the values of the derivatives at each point.
 
 See the Derivatives class for examples. 
 
