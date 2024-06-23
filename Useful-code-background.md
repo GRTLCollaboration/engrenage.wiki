@@ -49,7 +49,7 @@ See the Derivatives class for examples.
 
 ## Time integration of "RHS" calculation
 
-We make use of the highly optimised python 'ivp_solver' to perform the time integration of our solution. This essentially just takes the initial state, and given a function which computes the right hand side (the "rhs", which is $\partial_t \phi$) does something like:
+We make use of the highly optimised python `solve_ivp` class to perform the time integration of our solution. This essentially just takes the initial state, and given a function which computes the right hand side (the "rhs", which is $\partial_t \phi$) does something like:
 
 $$\phi(t + dt) = \phi(t) + \partial_t \phi ~ dt$$
 
