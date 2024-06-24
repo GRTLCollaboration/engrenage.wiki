@@ -16,5 +16,5 @@ For the third exercise see [this commit](https://github.com/GRTLCollaboration/en
 
 For the fourth exercise see [this commit](https://github.com/GRTLCollaboration/engrenage/commit/0428caed832483dcc03efdfea59f72aa0e6c38f0)
 
-Note that in each case you will need to update the ipynb to be able to view the results. This isn't easy to view in the commit interface but you can see the final result [here]()
+Note that in each case you will need to update the ipynb (e.g. to change the variable, or the range of the plots) to be able to view the results. This isn't easy to view in the commit interface but you can see an example [here](https://github.com/GRTLCollaboration/engrenage/blob/NewHorizonsForPsi_Solutions/examples/BHEvolutionWithSF.ipynb)
 
