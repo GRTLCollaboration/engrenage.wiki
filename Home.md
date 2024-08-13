@@ -9,7 +9,7 @@ We have put together the following set of documentation which we hope will help 
 
 * *I want to use Engrenage for my research project*
 
-Stop! Engrenage is not designed for doing actual research projects (although for creating small tests, or masters level projects to learn NR it may be useful). You should instead go to Engrenage's parent [[GRChombo|https://github.com/GRChombo]] or another more developed NR code.
+Stop and think! Engrenage was not really designed for doing research projects although it can be if you have a specific problem in spherical symmetry. It is best for creating tests, or for masters level projects to learn NR. For larger problems you may want to go to Engrenage's parent [[GRChombo|https://github.com/GRChombo]] or another more developed NR code.
 
 * *I don't know anything about GR and want to learn NR*
 
