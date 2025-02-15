@@ -27,7 +27,7 @@ Please note our [[License | License]] and [[Citation | Citation]] guidance.
 
 If you know NR you probably don't need to learn Engrenage :-) But maybe you want to use it to teach your own students about NR, which I strongly encourage!
 
-There are some features of Engrenage that differ from standard 3+1D BSSN codes in order to get an acceptable runtime on a laptop - in particular the formulation uses the reference metric approach and spherical symmetry is assumed. There is also an option to use logarithmic radial coordinates. These features and their implementation are briefly described in [[Technical details specific to Engrenage|Technical details specific to Engrenage]].
+There are some features of Engrenage that differ from standard 3+1D BSSN codes in order to get an acceptable runtime on a laptop - in particular the formulation uses the reference metric approach and spherical symmetry is assumed. There is also an option to use non equally spaced radial coordinates. These features and their implementation are briefly described in [[Technical details specific to Engrenage|Technical details specific to Engrenage]].
 
 Please note our [[License | License]] and [[Citation | Citation]] guidance.
 
