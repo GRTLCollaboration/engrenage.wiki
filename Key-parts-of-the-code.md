@@ -26,8 +26,8 @@ The key files of interest are:
 
 4. The [rhsevolution](https://github.com/GRTLCollaboration/engrenage/blob/main/source/core/rhsevolution.py) is the main file for calculating the time evolution of the quantities (the so called "rhs" or "right hand side", referring to the evolution equations when cast in the form $\partial_t \phi = ...$). This relies on the matter class provided to calculate the matter evolution and sources, and the [bssn rhs](https://github.com/GRTLCollaboration/engrenage/blob/main/source/bssn/bssnrhs.py) file to calculate the evolution of the BSSN variables. The [tensor algebra](https://github.com/GRTLCollaboration/engrenage/blob/main/source/bssn/tensoralgebra.py) file provides many geometric functions such as the calculation of the 3D Ricci tensor.
 
-5. It is in principle possible to change the background reference metric, currently only flat space in spherical polar coordinates is provided [here](https://github.com/GRTLCollaboration/engrenage/blob/main/source/backgrounds/sphericalbackground.py). This isn't very well tested so use at your own risk!
+5. It is in principle possible to change the background reference metric, currently only flat space in spherical polar coordinates is provided [here](https://github.com/GRTLCollaboration/engrenage/blob/main/source/backgrounds/sphericalbackground.py). This feature isn't very well tested so develop your own background at your own risk!
 
-6. Finally, hamdiagnostic provides a (post processing) diagnostic for the Hamiltonian constraint, which is demonstrated in both examples.
+6. Finally, [ham diagnostic](https://github.com/GRTLCollaboration/engrenage/blob/main/source/bssn/hamdiagnostic.py) provides a (post processing) diagnostic for the Hamiltonian constraint, which is demonstrated in both examples.
 
 That's it! All these files are relatively short and should be fairly self explanatory - I recommend that you scan through them and try to parse what is happening at each point. The tips in [[Useful code background | Useful code background]] may help with some of the more obscure parts of the code.
