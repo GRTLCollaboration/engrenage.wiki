@@ -29,7 +29,7 @@ params = CubicSpacing.get_parameters(r_max, min_dr, max_dr)
 spacing = CubicSpacing(**params)
 ```
 
-to get a grid that goes out to `r_max` with the specified min and max spacings.
+to get a grid that goes out to `r_max` with the specified min and max spacings. A very nice notebook in which you can visualise the spacing is provided [here](https://github.com/GRTLCollaboration/engrenage/blob/main/examples/spacing.ipynb).
 
 There are 3 *ghost cells* at each end of the grid, which are not evolved but are filled according to some user specified rules. For the points at the inner boundary the values can be directly copied from the corresponding evolved points in the positive $r>0$ part of the grid (but taking into account their parity change under $r$ -> $-r$, as specified in `statevariables.py`). 
 
