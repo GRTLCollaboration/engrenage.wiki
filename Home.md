@@ -23,7 +23,7 @@ Technical Note: This code uses the BSSN formulation of NR, which is not the only
 
 Please note our [[License | License]] and [[Citation | Citation]] guidance.
 
-* *I know NR and want to learn/use BabyGRChombo*
+* *I know NR and want to learn/use engrenage*
 
 If you know NR you probably don't need to learn Engrenage :-) But maybe you want to use it to teach your own students about NR, which I strongly encourage!
 
