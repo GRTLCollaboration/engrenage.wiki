@@ -6,7 +6,9 @@ The ordering of the variables is specified in `statevariables.py` and by default
 
 As a simple example, if our grid only had N=4 points at [-r/2, r/2, 3r/2, 5r/2] then the state with scalar matter would be a long vector like:
 
-$$[phi(-r/2), phi(r/2), phi(3r/2), phi(5r/2), hrr(-r/2), hrr(r/2), hrr(3r/2), hrr(5r/2), htt(-r/2).... v(3r/2), v(5r/2)]$$
+```
+[phi(-r/2), phi(r/2), phi(3r/2), phi(5r/2), hrr(-r/2), hrr(r/2), hrr(3r/2), hrr(5r/2), htt(-r/2).... v(3r/2), v(5r/2)]
+```
 
 We will pack and unpack this state vector into structs that contain all the BSSN variables in tensor form to assist in making the code more readable, but we can always just index into the variable we want at some position if we have the full state vector.
 
