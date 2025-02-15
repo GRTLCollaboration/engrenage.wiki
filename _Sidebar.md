@@ -23,7 +23,9 @@
   * [[Exercises to extend the code: level 1 | Exercises to extend the code: level 1 ]]
   * [[Exercises to extend the code: level 2 | Exercises to extend the code: level 2 ]]
 
-* [[New Horizons for Psi workshop|New Horizons for Psi workshop]]
+* [[Courses using engrenage|Courses using engrenage]]
+  * [[New Horizons for Psi workshop|New Horizons for Psi workshop]]
+  * [[LTCC 5 week course|LTCC 5 week course]]
 
 * [[Useful Resources|Useful Resources]]
 
