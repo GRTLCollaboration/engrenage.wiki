@@ -7,6 +7,23 @@ This week we will review the basic principle of numerical relativity and the ADM
 The lecture notes are here.
 [LTCC_W1.pdf](https://github.com/user-attachments/files/18811015/LTCC_W1.pdf)
 
-
 The exercises are here.
 [LTCC_W1_Exercises.pdf](https://github.com/user-attachments/files/18811021/LTCC_W1_Exercises.pdf)
+
+The solutions will appear here after the classes!
+
+### Week 2 material
+
+Coming soon.
+
+### Week 3 material
+
+Coming soon.
+
+### Week 4 material
+
+Coming soon.
+
+### Week 5 material
+
+Coming soon.
