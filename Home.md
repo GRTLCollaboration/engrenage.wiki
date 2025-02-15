@@ -1,6 +1,6 @@
 **Welcome to the Engrenage wiki!**
 
-Engrenage (the code formerly known as BabyGRChombo) is a spherically symmetric BSSN code designed for teaching Numerical Relativity (NR), which is the solution of the Einstein Equations of General Relativity (GR) using numerical methods. The code includes a scalar field (obeying the [Klein Gordon equation](https://en.wikipedia.org/wiki/Klein–Gordon_equation) for a minimally coupled spin 0 field) as the matter source of the metric curvature.
+Engrenage (the code formerly known as BabyGRChombo) is a spherically symmetric BSSN Numerical Relativity (NR) code - it finds the solution of the Einstein Equations of General Relativity (GR) using numerical methods. The code includes a scalar field (obeying the [Klein Gordon equation](https://en.wikipedia.org/wiki/Klein–Gordon_equation) for a minimally coupled spin 0 field) as the matter source of the metric curvature.
 It currently includes two physical examples - a black hole and a real scalar boson star (or oscillaton).
 
 We have put together the following set of documentation which we hope will help you to get started using Engrenage. A contents bar should be shown on the right hand side of the wiki (or below if you are on a small screen) to help you navigate the documentation.
