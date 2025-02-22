@@ -21,6 +21,13 @@ In the longer term, the NR textbooks of Alcubierre, Baumgarte & Shapiro, and Shi
 
 You should only need the command line to install python and open the jupyter notebook, but if you are now asking yourself "what is a command line?" or "where do I find this thing called a terminal?", see the instructions  [[here|https://www.ionos.co.uk/help/email/troubleshooting-mail-basicmail-business/access-the-command-prompt-or-terminal]] and a list of the main commands [[here|https://www.codecademy.com/article/command-line-commands]]. Google is going to be your friend here.
 
+Usually you can just search for "terminal" in the applications menu and click on it.
+
+If you have a Windows machine I strongly suggest that you first [install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install), so that you can use the linux terminal as nature intended.
+
+The following are the key commands: `mkdir` (make a new directory) `ls` (or `dir`) (list the directories) `cd` (change directory, note `cd ..` takes you up a level) `rm` (or `rd`) (remove file - be careful with this one! Add `-r` to remove a folder and all its contents), `mv` (to move a file). If all else fails the nuclear option is to hold Control and press c to kill the process running in a terminal.
+
+
 ## Python, Anaconda and virtual environments
 
 There are many introductory online courses for python, for example [[here| https://try.codecademy.com/learn-python-3]]. You should always use python 3 and not python 2 which is now defunct (mostly).
@@ -35,19 +42,7 @@ _Here we will describe how to use Anaconda to `conda install` packages. A common
 
 Anaconda provides an installation including Python 3 and Jupyter Notebooks (and many other things) that runs on Windows, Linux, and MacOS, so you can install [Anaconda](http://www.anaconda.com/download/) on most systems. Please make sure you use the latest Python 3 version available.
 
-To set up a virtual environment we will need to use the _command line_, which is accessed via a _terminal_.
-
-### Accessing the command line via the terminal
-
-If you are now asking yourself "what is a command line?" or "where do I find this thing called a terminal?", don't worry, there are instructions below. Basically a command line is a more basic (but also more powerful) way of [telling the computer what to do](https://www.youtube.com/watch?v=QpWhugUmV5U). A list of the main commands is [[here|https://www.codecademy.com/article/command-line-commands]].
-
-The following are the key ones: `mkdir` (make a new directory) `ls` (or `dir`) (list the directories) `cd` (change directory, note `cd ..` takes you up a level) `rm` (or `rd`) (remove file - be careful with this one! Add `-r` to remove a folder and all its contents), `mv` (to move a file). If all else fails the nuclear option is to hold Control and press c to kill the process running in a terminal.
-
-### Opening a terminal on your own computer and installing Anaconda
-
-Because I don't know what operating system you are using, you need to look at the instructions  [[here|https://www.ionos.co.uk/help/email/troubleshooting-mail-basicmail-business/access-the-command-prompt-or-terminal]]. Usually you can just search for "terminal" in the applications menu and click on it.
-
-If you have a Windows machine I strongly suggest that you first [install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install), so that you can use the linux terminal as nature intended.
+To set up a virtual environment we will need to use the _command line_, which is accessed via the _terminal_ (see instructions above).
 
 ### Create an environment called `myenv`
 
