@@ -14,7 +14,13 @@ The solutions will appear here after the classes!
 
 ### Week 2 material
 
-Coming soon.
+The lecture notes are here.
+[LTCC_W2.pdf](https://github.com/user-attachments/files/18923333/LTCC_W2.pdf)
+
+The exercises are here.
+[LTCC_W2_Exercises.pdf](https://github.com/user-attachments/files/18923330/LTCC_W2_Exercises.pdf)
+
+The solutions will appear here after the classes!
 
 ### Week 3 material
 
