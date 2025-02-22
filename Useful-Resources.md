@@ -67,14 +67,12 @@ To activate your environment simply type:
 conda activate myenv
 ```
 
-The terminal prompt will now look like `(myenv) G:/>`. You will need to activate the environment every time you log in and start work.
+The terminal prompt will now look something like `(myenv) G:/>`. You will need to activate the environment every time you log in and start work.
 
 To deactivate just type
 ```
 conda deactivate
 ```
-
-### Check it has worked
 
 You should now be able to use all of the packages that were installed, so try opening the Jupyter notebook interface by typing `jupyter notebook`.
 
@@ -89,7 +87,6 @@ and check it worked by doing
 conda info --envs
 ```
 which should not return the `myenv` any more.
-
 
 ## Git guide
 
