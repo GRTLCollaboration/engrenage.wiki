@@ -1,5 +1,7 @@
 These materials support the course at the [London Taught Course Centre](https://www.ltcc.ac.uk/timetable/), run in February-March 2025.
 
+The solutions will appear here after the classes!
+
 ### Week 1 material
 
 This week we will review the basic principle of numerical relativity and the ADM formalism, and extend them to the BSSN reference metric formulation used in the code. We will check the derivations of the constraint equations in this formulation, and implement the momentum constraint, using the [existing code for the hamiltonian constraint](https://github.com/GRTLCollaboration/engrenage/blob/main/source/bssn/hamdiagnostic.py) as a starting point.
@@ -10,8 +12,6 @@ The lecture notes are here.
 The exercises are here.
 [LTCC_W1_Exercises.pdf](https://github.com/user-attachments/files/18811021/LTCC_W1_Exercises.pdf)
 
-The solutions will appear here after the classes!
-
 ### Week 2 material
 
 The lecture notes are here.
@@ -19,8 +19,6 @@ The lecture notes are here.
 
 The exercises are here.
 [LTCC_W2_Exercises.pdf](https://github.com/user-attachments/files/18923330/LTCC_W2_Exercises.pdf)
-
-The solutions will appear here after the classes!
 
 ### Week 3 material
 
