@@ -24,7 +24,11 @@ The solutions will appear here after the classes!
 
 ### Week 3 material
 
-Coming soon.
+The lecture notes are here.
+[LTCC_W3.pdf](https://github.com/user-attachments/files/19044764/LTCC_W3.pdf)
+
+The exercises are here.
+[LTCC_W3_Exercises.pdf](https://github.com/user-attachments/files/19044765/LTCC_W3_Exercises.pdf)
 
 ### Week 4 material
 
