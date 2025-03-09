@@ -41,7 +41,8 @@ The lecture notes are here.
 
 
 The exercises are here.
-...
+[LTCC_W4_Exercises.pdf](https://github.com/user-attachments/files/19149643/LTCC_W4_Exercises.pdf)
+
 
 ### Week 5 material
 
