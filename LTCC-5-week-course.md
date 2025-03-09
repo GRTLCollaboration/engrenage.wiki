@@ -34,7 +34,14 @@ The exercises are here.
 
 ### Week 4 material
 
-Coming soon.
+This week we will review the lapse and shift, the effect of dynamical gauges and the implications for the gauge dependence of diagnostics.
+
+The lecture notes are here.
+[LTCC_W4_Lectures.pdf](https://github.com/user-attachments/files/19149612/LTCC_W4_Lectures.pdf)
+
+
+The exercises are here.
+...
 
 ### Week 5 material
 
