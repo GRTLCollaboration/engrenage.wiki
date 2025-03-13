@@ -50,4 +50,5 @@ The exercises are here.
 The lecture notes are here.
 
 The exercises are here.
+[LTCC_W5_Exercises.pdf](https://github.com/user-attachments/files/19231192/LTCC_W5_Exercises.pdf)
 
