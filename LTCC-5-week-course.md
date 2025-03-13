@@ -1,6 +1,8 @@
 These materials support the course at the [London Taught Course Centre](https://www.ltcc.ac.uk/timetable/), run in February-March 2025.
 
-The solutions will appear here after the classes!
+The complete final assessment is here:
+[FinalAssessment.pdf](https://github.com/user-attachments/files/19231164/FinalAssessment.pdf)
+which is composed of the exercises for each week below.
 
 ### Week 1 material
 
@@ -39,11 +41,13 @@ This week we will review the lapse and shift, the effect of dynamical gauges and
 The lecture notes are here.
 [LTCC_W4_Lectures.pdf](https://github.com/user-attachments/files/19149612/LTCC_W4_Lectures.pdf)
 
-
 The exercises are here.
 [LTCC_W4_Exercises.pdf](https://github.com/user-attachments/files/19149643/LTCC_W4_Exercises.pdf)
 
 
 ### Week 5 material
 
-Coming soon.
+The lecture notes are here.
+
+The exercises are here.
+
