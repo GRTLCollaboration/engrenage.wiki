@@ -2,6 +2,7 @@ These materials support the course at the [London Taught Course Centre](https://
 
 The complete final assessment is here:
 [FinalAssessment.pdf](https://github.com/user-attachments/files/19298274/FinalAssessment.pdf)
+And the **deadline for submission of this by email is 5pm on Wednesday 30 April 2021**
 
 And the lecture notes are here:
 [LTCC_LectureNotes.pdf](https://github.com/user-attachments/files/19298279/LTCC_LectureNotes.pdf)
