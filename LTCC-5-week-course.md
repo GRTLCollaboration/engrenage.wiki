@@ -1,7 +1,7 @@
 These materials support the course at the [London Taught Course Centre](https://www.ltcc.ac.uk/timetable/), run in February-March 2025.
 
-The complete final assessment is here:
-[FinalAssessment.pdf](https://github.com/user-attachments/files/19298274/FinalAssessment.pdf)
+The complete final assessment is here (some typos corrected in this version, still only asymptotically typo free):
+[FinalAssessment.pdf](https://github.com/user-attachments/files/19527451/FinalAssessment.pdf)
 And the **deadline for submission of this by email is 5pm on Wednesday 30 April 2025**
 
 And the lecture notes are here:
