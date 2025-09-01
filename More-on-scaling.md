@@ -119,12 +119,12 @@ For upper indices, **scaling is inverted**:
 
 | Object Type                | Symbol                  | Scaling Relation                                                                 | Code Example                                      |
 |----------------------------|------------------------|----------------------------------------------------------------------------------|--------------------------------------------------|
-| Covariant Tensor (2-index) | $M_{ij}$             | $m_{ij} = s^{-1}_{ij} M_{ij}$                                                  | `rescaled_m_LL = background.inverse_scaling_matrix * M_LL` |
-| Contravariant Tensor (2-index) | $M^{ij}$         | $m^{ij} = s_{ij} M^{ij}$                                                       | `m_UU = background.scaling_matrix * M_UU`         |
+| Covariant Tensor (2-index) | $M_ {ij}$             | $m_ {ij} = s^ {-1}_ {ij} M_ {ij}$                                                  | `rescaled_m_LL = background.inverse_scaling_matrix * M_LL` |
+| Contravariant Tensor (2-index) | $M^ {ij}$         | $m^ {ij} = s_ {ij} M^ {ij}$                                                       | `m_UU = background.scaling_matrix * M_UU`         |
 | Covariant Vector (1-index) | $\Lambda_i$          | $\lambda_i = s^{-1}_i \Lambda_i$                                               | `lambda_L = background.inverse_scaling_vector * Lambda_L` |
 | Contravariant Vector (1-index) | $\Lambda^i$     | $\lambda^i = s_i \Lambda^i$                                                    | `lambda_U = background.scaling_vector * Lambda_U` |
-| Metric (full)              | $\bar{\gamma}_{ij}$  | $\bar{\gamma}_{ij} = \hat{\gamma}_{ij} + s_{ij} h_{ij}$                        | `metric_LL = background.metric + background.scaling_matrix * h_LL` |
-| Trace-Free Extrinsic Curv. | $\bar{A}_{ij}$       | $\bar{A}_{ij} = s_{ij} a_{ij}$                                                 | `bar_A_LL = background.scaling_matrix * a_LL`     |
+| Metric (full)              | $\bar{\gamma}_ {ij}$  | $\bar{\gamma}_{ij} = \hat{\gamma}_ {ij} + s_ {ij} h_ {ij}$                        | `metric_LL = background.metric + background.scaling_matrix * h_LL` |
+| Trace-Free Extrinsic Curv. | $\bar{A}_ {ij}$       | $\bar{A}_ {ij} = s_ {ij} a_ {ij}$                                                 | `bar_A_LL = background.scaling_matrix * a_LL`     |
 
 ---
 
