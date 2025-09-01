@@ -105,52 +105,12 @@ In general:
   ```python
   bar_A_LL = background.scaling_matrix * bssn_vars.a_LL
 
+For upper indices, scaling is inverted:
 
+- $$\Lambda^ i = s^ i \lambda^ i = (s_ i)^ {-1} \lambda^ i$$
+  ```python
+  Lambda_U = background.inverse_scaling_vector * lambda_U
 
-
-
-
-
-
-
-
-
-
-
-
-## Same philosophy for other objects
-
-Up until now, we have only discussed that in order to evolve the metric $\bar{\gamma}_ {ij}$ on the grid (over time), we only need to evolve the 'scaled' object $h_ {ij}$ on the grid. And to get back the physical metric, we multiply $h_ {ij}$ by the scaling matrix $s_{ij}$ and add back the background metric $\hat{\gamma}_ {ij}$.
-
-The same philosophy can be applied to other objects evolved over the grid
-
-$$ \bar{A}_ {ij} = s_{ij} a_{ij}$$
-
-
-Note that in the second example, we don't have a scaling matrix but a scaling vector. These are all defined nicely in the code so you don't have to worry about it, this is just to get the idea.
-
-## Scaling in practice
-
-In practice the object that you will come across the most is the scaled version of $a_{ij}$.
-You should know that 
-
-$$\bar{A}_ {ij} = s_{ij} a_{ij}$$
-
-Is written in the code as `bar_A_LL = background.scaling_matrix * bssn_vars.a_LL`.
-
-In the case you have an object $M_ {ij}$ that you would want to convert in a 'scaled' form, you multiply it by the inverse of the scaling matrix $s_ {ij}^ {-1}$
-
-$$ m_ {ij} = s_ {ij}^ {-1} M_{ij}  $$
-
-Which in the code translates to `rescaled_m_LL = background.inverse_scaling_matrix * M_LL`.
-
-On a final note, in the case you are working with upper index objects, the scaling matrix operates in an inverted way:
-
-$$ \Lambda^ i = s^ i \lambda^ i = \Lambda^ i = (s_ i)^ {-1} \lambda^ i$$ 
-
-Which in the code translates to `Lambda_U = background.inverse_scaling_vector * lambda_U.
-
-$$ M^ {ij} = s^ {ij} m^ {ij} = (s_ {ij})^ {-1} m^ {ij}$$
-
-Which in the code translates to `M_UU = background.inverse_scaling_matrix * m_UU.
-
+- $$M^ {ij} = s^ {ij} m^ {ij} = (s_ {ij})^ {-1} m^ {ij}$$
+  ```python
+  M_UU = background.inverse_scaling_matrix * m_UU
