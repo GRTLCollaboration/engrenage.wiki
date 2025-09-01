@@ -5,9 +5,8 @@ The idea of 'scaling' is to factor out these coordinate divergencies out of the 
 
 ## Why is scaling even needed ? 
 Before talking about why it is needed, we should know quickly revise the formalism that is used in the code.
-The engrenage code is using a 
-
-$$\mathbb{N}_{ij} = \{ a \in \mathbb{Z} : a > 0 \}$$
+The engrenage code uses the reference metric approach given by
+$$\bar_{\gamma}_{ij} = \hat{\gamma}_{ij} + \epsilon_{ij}$$
 
 
 ## Where do these divergencies come from ? 
