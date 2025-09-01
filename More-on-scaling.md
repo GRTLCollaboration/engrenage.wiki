@@ -37,7 +37,7 @@ Using this approach, only the correction to the flat background needs to be evol
 
 Note that as $\epsilon^ {\theta \theta}$ gets close to $r=0$, it seems to have divergent behavior. This Behavior is due to the coordinate divergencies hidden inside $\epsilon^ {ij}$, purely due to the fact that we are working in spherical coordinates. It would be nice if these divergencies could be factored out, this is exactly the procedure of 'tensor scaling'. One could argue that analytically this is not a problem, and one would be right. But if finite differences are calculated (as is done in this code) close to $r=0$, these divergencies will lead to numerical instabilities when evolving these objects over the grid.
 
-## Where do these divergencies come from ? 
+## Where do these divergencies come from and how are they dealt with ? 
 To have a better idea where these divergencies come from we can rewrite $\epsilon_ {ij}$ by using $\epsilon_ {ij} = s_ {ij} h_ {ij}$
 
 $$
@@ -63,7 +63,7 @@ $$
 \end{pmatrix}
 $$
 
-The different factors of $\frac{1}{r^2}$ in $\epsilon^ {\theta \theta}$ and $\frac{1}{r^2 \sin^2\theta}$ in $\epsilon^ {\phi \phi}$ are causing the divergent behavior close to r=0. The trick is to just factor these 'prefactors' and be left with the 'scaled' object $h^ {ij}$. Afterwards, only $h^ {ij}$ needs to be evolved on the grid. Numerically this will be much more robust. 
+Where we used $\epislon_{ij} = s_{ij} h_{ij}$ and $s_{ij}$ is the 'scaling matrix'. The different factors of $\frac{1}{r^2}$ in $\epsilon^ {\theta \theta}$ and $\frac{1}{r^2 \sin^2\theta}$ in $\epsilon^ {\phi \phi}$ are causing the divergent behavior close to $r=0$. The trick is to just factor these 'prefactors' and be left with the 'scaled' object $h^ {ij}$. Afterwards, only $h^ {ij}$ needs to be evolved on the grid. Numerically this will be much more robust. 
 
 $$
 \epsilon^ {ij}=\begin{pmatrix}
@@ -82,7 +82,7 @@ $$
 \end{pmatrix}
 $$
 
-Note that the '*' between the two matrices denotes an element wise multiplication of two arrays and not matrix multiplication. The object that will be evolved on the grid is $h^ {ij}$, this will behave much smoother because we have factored out these coordinate divergencies coming from our spherical coordinates. To convince us even more, $h^ {\theta \theta}$ is plotted
+Note that the * between the two matrices denotes an element wise multiplication of two arrays and not matrix multiplication. The object that will be evolved on the grid is $h^ {ij}$, this will behave much smoother because we have factored out these coordinate divergencies coming from our spherical coordinates. To convince us even more, $h^ {\theta \theta}$ is plotted
 
 <p align="center">
   <img width="400" height="300" alt="lower" src="https://github.com/user-attachments/assets/5ac79c77-2ad0-493e-8fdb-258fc6129bff" />
