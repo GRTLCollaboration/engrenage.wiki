@@ -1,15 +1,14 @@
-Working in spherical symmetry is nice, since it reduces the simulation time drastically. But it does also introduce coordinate divergencies like $\frac{1}{r^2}$ and $\frac{1}{r^2\sin^2\theta}$ which will appear when evolving objects like the metric and the Trace Free extrinsic curvature on the grid. This may seem vague at first (and it is), but the concept is actually remarkably easy. Note that these 'coordinate divergencies' are only a problem numerically and not analytically (why this is the case will be explained on this page).
+Working in spherical symmetry is computationally efficient, as it drastically reduces simulation time. However, it also introduces **coordinate singularities** such as $\frac{1}{r^2}$ and $\frac{1}{r^2\sin^2\theta}$ which appear when evolving objects like the metric or the trace-free extrinsic curvature on a numerical grid. Analytically, these divergences are harmless because the full tensors are smooth geometric objects, but numerically they can cause instabilities near $r=0$, where finite differences amplify errors.
 
-The idea of 'scaling' is to factor out these coordinate divergencies out of the object we want to evolve on the grid. This way we are left with a scaled object, which is the actual object we evolve on the grid (since it is numerically more robust). To regain the actual physical information, we can undo the scaling (factor back in these coordinate divergencies).
+The key idea of **tensor scaling** is to explicitly factor out these known coordinate singularities, leaving behind a smooth **scaled tensor** that is numerically stable to evolve. The physical tensor can always be recovered by multiplying back the scaling factors.
 
 
-## Why is scaling even needed ? 
-Before talking about why it is needed, we should quickly revise the formalism that is used in the code.
-The engrenage code uses the reference metric approach given by
+## Why is scaling needed ? 
+The Engrenage code uses a **reference metric formulation**:
 
 $$ \bar{\gamma}_ {ij}  = \hat{\gamma}_ {ij}   + \epsilon_{ij} $$
 
-Here $\hat{\gamma}_ {ij}$ is the flat metric in spherical coordinates 
+Where $\hat{\gamma}_ {ij}$ is the flat spherical metric:
 
 $$
 \hat{\gamma}_ {ij}= \begin{pmatrix}
@@ -19,7 +18,7 @@ $$
 \end{pmatrix}
 $$
 
-and $\epsilon_{ij}$ is a correction term which does not need to be small.
+and $\epsilon_{ij}$ is a correction term which does not need to be small:
 
 $$
 \epsilon_ {ij}= \begin{pmatrix}
@@ -28,6 +27,42 @@ $$
 \ \epsilon_{r\phi} &  \epsilon_{\theta\phi} &  \epsilon_{\phi\phi}
 \end{pmatrix}
 $$
+
+When plotting components like $\epsilon^ {\theta \theta}$ (note the upper indices)  near $r=0$, the component appears to diverge, not due to a physical singularity, but because raising the indices with $\bar{\gamma}^ {ij}$ introduces explicit coordinate factors of $\frac{1}{r^2}$ and $\frac{1}{r^2\sin^2\theta}$. While this is fine analytically, numerically it can destabilize evolution near coordinate singularities.
+
+## Factoring Out Divergences
+We rewrite
+
+$$ \epsilon_ {ij} = s_ {ij} h_ {ij}$$
+
+where $(s_ {ij}$ is the **scaling matrix** containing the known $r$- and $\theta$-dependent prefactors, and $h_{ij}$ is the smooth (scaled) tensor to evolve:
+
+$$
+\epsilon_ {ij}=\begin{pmatrix}
+h_{rr} & r h_{r\theta} & r \sin\theta h_{r\phi} \\
+r h_{r\theta} & r^2 h_{\theta\theta} & r^2 \sin\theta h_{\theta\phi} \\
+r \sin\theta  h_{r\phi} & r^2 \sin\theta  h_{\theta\phi} & r^2 \sin^2\theta  h_{\phi\phi}
+\end{pmatrix}
+$$
+
+Raising indices introduces inverse powers of $r$ and $\sin \theta$
+
+$$
+\epsilon^ {ij}=\begin{pmatrix}
+\frac{1}{h_{rr}} & \frac{1}{r h_{r\theta}} & \frac{1}{r \sin\theta h_{r\phi}} \\
+\frac{1}{r h_{r\theta}} & \frac{1}{r^2 h_{\theta\theta}} & \frac{1}{r^2 \sin\theta h_{\theta\phi}} \\
+\frac{1}{r \sin\theta h_{r\phi}} & \frac{1}{r^2 \sin\theta h_{\theta\phi}} & \frac{1}{r^2 \sin^2\theta  h_{\phi\phi}}
+\end{pmatrix}
+$$
+
+
+
+
+
+
+
+
+
 
 Using this approach, only the correction to the flat background needs to be evolved. Plotting out $\epsilon^ {\theta \theta}$ over the radius 
 
@@ -124,11 +159,4 @@ Which in the code translates to `Lambda_U = background.inverse_scaling_vector * 
 $$ M^ {ij} = s^ {ij} m^ {ij} = (s_ {ij})^ {-1} m^ {ij}$$
 
 Which in the code translates to `M_UU = background.inverse_scaling_matrix * m_UU.
-
-
-
-
-
-
-
 
