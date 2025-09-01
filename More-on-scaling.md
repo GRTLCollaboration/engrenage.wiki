@@ -55,6 +55,45 @@ $$
 \end{pmatrix}
 $$
 
+We can rewrite this elementwise as
+
+$$\epsilon^ {ij} = s^ {ij} * h^ {ij}$$
+
+$$
+\begin{pmatrix}
+\frac{1}{h_{rr}} & \frac{1}{r h_{r\theta}} & \frac{1}{r \sin\theta h_{r\phi}} \\
+\frac{1}{r h_{r\theta}} & \frac{1}{r^2 h_{\theta\theta}} & \frac{1}{r^2 \sin\theta h_{\theta\phi}} \\
+\frac{1}{r \sin\theta h_{r\phi}} & \frac{1}{r^2 \sin\theta h_{\theta\phi}} & \frac{1}{r^2 \sin^2\theta  h_{\phi\phi}}
+\end{pmatrix}=\begin{pmatrix}
+1 & \frac{1}{r} & \frac{1}{r \sin\theta} \\
+\frac{1}{r } & \frac{1}{r^2 } & \frac{1}{r^2 \sin\theta } \\
+\frac{1}{r \sin\theta } & \frac{1}{r^2 \sin\theta } & \frac{1}{r^2 \sin^2\theta }
+\end{pmatrix}*
+\begin{pmatrix}
+\frac{1}{h_ {rr}} & \frac{1}{h_{r\theta}} & \frac{1}{h_{r\phi}} \\
+\frac{1}{h_{r\theta}} & \frac{1}{h_{\theta\theta}} & \frac{1}{h_{\theta\phi}} \\
+\frac{1}{h_{r\phi}} & \frac{1}{h_{\theta\phi}} & \frac{1}{h_{\phi\phi}}
+\end{pmatrix}
+$$
+
+Where $s^ {ij}$ collects all coordinate prefactors and $h^ {ij}$ is smooth. We evolve $h^ {ij}$ numerically, and reconstruct $\epsilon^ {ij}$ by multiplying back by the scaling matrix. Here `*` denotes **elementwise multiplication**, not matrix multiplication.
+
+By evolving $h^ {ij}$ numerically, we avoid divergencies near coordinate singularities. The physical tensor is reconstructed by multiplying by the scaling matrix $s_ {ij}$.
+
+
+### Visual Comparison
+- **Unscaled $\epsilon^ {\theta\theta}$**: Diverges near $r=0$.  
+- **Scaled $h^ {ij}$**: Smooth and numerically stable near $r=0$.
+
+<p align="center">
+  <img width="400" height="300" alt="unscaled" src="https://github.com/user-attachments/assets/fa4b64c2-7d67-4568-bb32-5a5c0d3a8de4" />
+  <img width="400" height="300" alt="scaled" src="https://github.com/user-attachments/assets/5ac79c77-2ad0-493e-8fdb-258fc6129bff" />
+</p>
+
+
+
+
+
 
 
 
