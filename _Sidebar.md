@@ -14,6 +14,7 @@
   * [[Installation | Installation]]
   * [[Key parts of the code | Key parts of the code]]
   * [[Useful code background | Useful code background]]
+  * [[More on scaling | More on scaling]]
   * [[Running the oscillaton example | Running the oscillaton example]]
   * [[Running the black hole example | Running the black hole example]]
   * [[Debugging | Debugging]]
