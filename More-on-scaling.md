@@ -115,8 +115,16 @@ $$ m_ {ij} = s_ {ij}^ {-1} M_{ij}  $$
 
 Which in the code translates to `rescaled_m_LL = background.inverse_scaling_matrix * M_LL`.
 
-On a final note, in the case you are working with upper index objects, the scaling matrix operates in an inverted way
-$$ \Lambda^ i = s^ i \lambda^ i = \Lambda^ i = (s_ i)^ {-1} \lambda^ i$$
+On a final note, in the case you are working with upper index objects, the scaling matrix operates in an inverted way:
+
+$$ \Lambda^ i = s^ i \lambda^ i = \Lambda^ i = (s_ i)^ {-1} \lambda^ i$$ 
+
+Which in the code translates to `Lambda_U = background.inverse_scaling_vector * lambda_U.
+
+$$ M^ {ij} = s^ {ij} m^ {ij} = (s_ {ij})^ {-1} m^ {ij}$$
+
+Which in the code translates to `M_UU = background.inverse_scaling_matrix * m_UU.
+
 
 
 
