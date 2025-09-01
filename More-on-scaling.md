@@ -123,8 +123,9 @@ For upper indices, **scaling is inverted**:
 | Contravariant Tensor (2-index) | $M^ {ij}$         | $m^ {ij} = s_ {ij} M^ {ij}$                                                       | `m_UU = background.scaling_matrix * M_UU`         |
 | Covariant Vector (1-index) | $\Lambda_i$          | $\lambda_i = s^{-1}_i \Lambda_i$                                               | `lambda_L = background.inverse_scaling_vector * Lambda_L` |
 | Contravariant Vector (1-index) | $\Lambda^i$     | $\lambda^i = s_i \Lambda^i$                                                    | `lambda_U = background.scaling_vector * Lambda_U` |
-| Metric (full)              | $\bar{\gamma}_ {ij}$  | $\bar{\gamma}_{ij} = \hat{\gamma}_ {ij} + s_ {ij} h_ {ij}$                        | `metric_LL = background.metric + background.scaling_matrix * h_LL` |
+| Metric (full)              | $\bar{\gamma}_ {ij}$  | $\bar{\gamma}_ {ij} = \hat{\gamma}_ {ij} + s_ {ij} h_ {ij}$                        | `metric_LL = background.metric + background.scaling_matrix * h_LL` |
 | Trace-Free Extrinsic Curv. | $\bar{A}_ {ij}$       | $\bar{A}_ {ij} = s_ {ij} a_ {ij}$                                                 | `bar_A_LL = background.scaling_matrix * a_LL`     |
+| Derivative Trace-Free Extrinsic Curv. | $\partial_i \bar{A}_ {ij}$       | $\partial_i\bar{A}_ {ij} = \partial_i (s_ {ij}) a_ {ij} + s_ {ij} \partial_i (a_ {ij})$                                                 | `d1_bar_A_LL = background.d1_scaling_matrix * bssn_vars.a_LL[:,:,:,np.newaxis] + background.scaling_matrix[:,:,:,np.newaxis] * d1.a_LL `     |
 
 ---
 
