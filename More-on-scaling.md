@@ -115,7 +115,7 @@ For upper indices, **scaling is inverted**:
   ```python
   M_UU = background.inverse_scaling_matrix * m_UU
 
-Finally and most importantly, while taking *derivatives*. You have to take the scaling matrix into account
+Finally and most importantly, while taking ****derivatives****. You have to take the scaling matrix into account
 
 - While taking the derivative of $\bar{A}_ {ij}$, you are actually taking the derivative of the product $s_ {ij} a_ {ij}$. Hence you have to use the product rule!!! $\partial_i\bar{A}_ {ij} = \partial_i (s_ {ij} a_ {ij})= \partial_i (s_ {ij}) a_ {ij} + s_ {ij} \partial_i (a_ {ij})$ 
   ```python
