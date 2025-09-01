@@ -7,7 +7,7 @@ The idea of 'scaling' is to factor out these coordinate divergencies out of the 
 Before talking about why it is needed, we should know quickly revise the formalism that is used in the code.
 The engrenage code is using a 
 
-$$\mathbb{N} = \{ a \in \mathbb{Z} : a > 0 \}$$
+$$\mathbb{N}_{ij} = \{ a \in \mathbb{Z} : a > 0 \}$$
 
 
 ## Where do these divergencies come from ? 
