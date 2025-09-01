@@ -115,7 +115,14 @@ For upper indices, **scaling is inverted**:
   ```python
   M_UU = background.inverse_scaling_matrix * m_UU
 
-### Scaling Conventions Summary
+Finally and most importantly, while taking *derivatives*. You have to take the scaling matrix into account
+
+- While taking the derivative of $\bar{A}_ {ij}$, you are actually taking the derivative of the product $s_ {ij} a_ {ij}$. Hence you have to use the product rule!!! $\partial_i\bar{A}_ {ij} = \partial_i (s_ {ij} a_ {ij})= \partial_i (s_ {ij}) a_ {ij} + s_ {ij} \partial_i (a_ {ij})$ 
+  ```python
+   d1_bar_A_LL = background.d1_scaling_matrix * bssn_vars.a_LL[:,:,:,np.newaxis] + background.scaling_matrix[:,:,:,np.newaxis] * d1.a_LL
+
+
+### Summary of Conventions Table 
 
 | Object Type                | Symbol                  | Scaling Relation                                                                 | Code Example                                      |
 |----------------------------|------------------------|----------------------------------------------------------------------------------|--------------------------------------------------|
@@ -134,5 +141,4 @@ For upper indices, **scaling is inverted**:
 - `L` = Lower (covariant) vector  
 - `U` = Upper (contravariant) vector  
 
-This table provides a quick reference for which scaling factor (matrix or vector) to use, based on index positions.
 
