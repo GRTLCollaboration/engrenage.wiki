@@ -9,6 +9,9 @@ The engrenage code uses the reference metric approach given by
 
 $$ \bar{\gamma}_{ij} = \hat{\gamma}_{ij} + \epsilon_{ij} $$
 
+$$P \left( A=2 \, \middle| \, \dfrac{A^2}{B}>4 \right)$$
+
+
 
 
 ## Where do these divergencies come from ? 
