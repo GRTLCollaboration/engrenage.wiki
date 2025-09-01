@@ -103,7 +103,20 @@ Note that in the second example, we don't have a scaling matrix but a scaling ve
 ## Scaling in practice
 
 In practice the object that you will come across the most is the scaled version of $a_{ij}$.
-You should know that `bar_A_LL = background.scaling_matrix * bssn_vars.a_LL`
+You should know that 
+
+$$\bar{A}_ {ij} = s_{ij} a_{ij}$$
+
+Is written in the code as `bar_A_LL = background.scaling_matrix * bssn_vars.a_LL`.
+
+In the case you have an object $M_ {ij}$ that you would want to convert in a 'scaled' form, you multiply it by the inverse of the scaling matrix $s_ {ij}^ {-1}$
+
+$$ m_ {ij} = s_ {ij}^ {-1} M_{ij}  $$
+
+Which in the code translates to `rescaled_m_LL = background.inverse_scaling_matrix * M_LL`.
+
+On a final note, in the case you are working with upper index objects, the scaling matrix operates in an inverted way
+$$ \Lambda^ i = s^ i \lambda^ i = \Lambda^ i = (s_ i)^ {-1} \lambda^ i$$
 
 
 
