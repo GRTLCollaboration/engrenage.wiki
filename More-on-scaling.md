@@ -7,9 +7,7 @@ The idea of 'scaling' is to factor out these coordinate divergencies out of the 
 Before talking about why it is needed, we should know quickly revise the formalism that is used in the code.
 The engrenage code uses the reference metric approach given by
 
-$$
-\bar{\gamma}_{ij} = \hat{\gamma}_{ij} + \epsilon_{ij}
-$$
+$$ \[ \bar{\gamma}_{ij} = \hat{\gamma}_{ij} + \epsilon_{ij} \] $$
 
 
 
