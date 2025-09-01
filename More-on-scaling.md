@@ -63,7 +63,7 @@ $$
 \end{pmatrix}
 $$
 
-Where we used $\epislon_{ij} = s_{ij} h_{ij}$ and $s_{ij}$ is the 'scaling matrix'. The different factors of $\frac{1}{r^2}$ in $\epsilon^ {\theta \theta}$ and $\frac{1}{r^2 \sin^2\theta}$ in $\epsilon^ {\phi \phi}$ are causing the divergent behavior close to $r=0$. The trick is to just factor these 'prefactors' and be left with the 'scaled' object $h^ {ij}$. Afterwards, only $h^ {ij}$ needs to be evolved on the grid. Numerically this will be much more robust. 
+Where we used $\epsilon_{ij} = s_{ij} h_{ij}$ and $s_{ij}$ is the 'scaling matrix'. The different factors of $\frac{1}{r^2}$ in $\epsilon^ {\theta \theta}$ and $\frac{1}{r^2 \sin^2\theta}$ in $\epsilon^ {\phi \phi}$ are causing the divergent behavior close to $r=0$. The trick is to just factor these 'prefactors' and be left with the 'scaled' object $h^ {ij}$. Afterwards, only $h^ {ij}$ needs to be evolved on the grid. Numerically this will be much more robust. 
 
 $$
 \epsilon^ {ij}=\begin{pmatrix}
@@ -89,12 +89,25 @@ Note that the * between the two matrices denotes an element wise multiplication 
 </p>
 
 
-
-
-
 ## Same philosophy for other objects
 
+Up until now, we have only discussed that in order to evolve the metric $\bar{\gamma}_ {ij}$ on the grid (over time), we only need to evolve the 'scaled' object $h_ {ij}$ on the grid. And to get back the physical metric, we multiply $h_ {ij}$ by the scaling matrix $s_{ij}$ and add back the background metric $\hat{\gamma}_ {ij}$.
+
+The same philosophy can be applied to other objects evolved over the grid
+
+$$ \bar{A}_ {ij} = s_{ij} a_{ij}$$
+$$ \bar{\Lambda}_i = s_i \lambda_i$$
+
+Note that in the second example, we don't have a scaling matrix but a scaling vector. These are all defined nicely in the code so you don't have to worry about it, this is just to get the idea.
+
 ## Scaling in practice
+
+In practice the object that you will come across the most is the scaled version of $a_{ij}$.
+You should know that `bar_A_LL = background.scaling_matrix * bssn_vars.a_LL`
+
+
+
+
 
 
 
